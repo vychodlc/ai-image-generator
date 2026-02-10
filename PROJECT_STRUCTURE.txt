@@ -1,0 +1,175 @@
+AI图片生成器 - 项目文件结构
+=====================================
+
+ai-image-generator/
+│
+├── 📄 配置文件
+│   ├── package.json              # 项目依赖和脚本
+│   ├── tsconfig.json             # TypeScript配置
+│   ├── next.config.ts            # Next.js配置
+│   ├── tailwind.config.ts        # Tailwind CSS配置
+│   ├── postcss.config.mjs        # PostCSS配置
+│   ├── .eslintrc.json            # ESLint配置
+│   ├── .env.local                # 环境变量（需配置）
+│   └── .gitignore                # Git忽略文件
+│
+├── 📚 文档
+│   ├── README.md                 # 项目说明文档
+│   ├── QUICKSTART.md             # 快速开始指南
+│   ├── PROJECT_SUMMARY.md        # 项目实现总结
+│   └── PROJECT_STRUCTURE.txt     # 本文件
+│
+├── 🔧 工具脚本
+│   └── verify-setup.js           # 环境验证脚本
+│
+├── 📱 app/ (Next.js App Router)
+│   ├── layout.tsx                # 根布局组件
+│   ├── page.tsx                  # 主页面
+│   ├── globals.css               # 全局样式
+│   └── api/
+│       └── generate-image/
+│           └── route.ts          # 图片生成API路由
+│
+├── 🎨 components/ (React组件)
+│   ├── ImageGenerator.tsx        # 主容器组件（整合所有功能）
+│   ├── CascadeSelector.tsx       # 三级级联选择器
+│   ├── PromptPreview.tsx         # 提示词预览组件
+│   ├── ImageResult.tsx           # 生成结果展示组件
+│   └── ui/ (基础UI组件)
+│       ├── Button.tsx            # 按钮组件
+│       ├── Card.tsx              # 卡片组件
+│       ├── Select.tsx            # 下拉选择器组件
+│       └── Loading.tsx           # 加载动画组件
+│
+├── 📚 lib/ (工具库和业务逻辑)
+│   ├── types.ts                  # TypeScript类型定义
+│   ├── ai-client.ts              # AI客户端抽象层
+│   ├── prompt-loader.ts          # 提示词数据加载器
+│   └── utils.ts                  # 工具函数（className合并）
+│
+├── 💾 data/ (数据文件)
+│   └── prompts.json              # 提示词配置文件
+│       └── 包含3个场景，8个提示词模板
+│
+├── 🖼️ public/ (静态资源)
+│   └── previews/
+│       └── README.md             # 预览图片说明
+│
+└── 📦 node_modules/ (依赖包)
+
+核心文件说明
+===========
+
+【关键文件 #1】lib/types.ts
+- 定义所有TypeScript类型
+- 包含Scene、Tag、PromptTemplate等数据结构
+- API请求/响应接口定义
+
+【关键文件 #2】lib/ai-client.ts
+- AI客户端抽象层
+- 支持Mock、HTTP、AI SDK三种模式
+- 工厂函数创建客户端实例
+
+【关键文件 #3】app/api/generate-image/route.ts
+- 服务端API路由
+- 参数验证和错误处理
+- 调用AI客户端生成图片
+
+【关键文件 #4】components/CascadeSelector.tsx
+- 三级级联选择器核心逻辑
+- 状态管理和联动效果
+- 选择变化回调
+
+【关键文件 #5】components/ImageGenerator.tsx
+- 主容器组件
+- 整合所有子组件
+- API调用和状态管理
+
+数据流向
+========
+
+1. 用户选择 → CascadeSelector
+   ↓
+2. 触发回调 → ImageGenerator (更新selectedPrompt)
+   ↓
+3. 显示预览 → PromptPreview
+   ↓
+4. 点击生成 → 调用API (/api/generate-image)
+   ↓
+5. API处理 → ai-client生成图片
+   ↓
+6. 返回结果 → ImageGenerator (更新generatedImage)
+   ↓
+7. 展示结果 → ImageResult
+
+组件层次
+========
+
+ImageGenerator (主容器)
+├── CascadeSelector (选择器)
+│   └── Select × 3 (场景/标签/提示词)
+├── PromptPreview (预览)
+│   └── Card + Image
+└── ImageResult (结果)
+    └── Card + Image + Button
+
+技术栈
+======
+
+前端框架: Next.js 15 (App Router)
+开发语言: TypeScript
+样式方案: Tailwind CSS 4
+UI组件库: 自定义 + Lucide Icons
+状态管理: React Hooks
+API路由: Next.js API Routes
+
+依赖包列表
+==========
+
+核心依赖:
+- next: ^16.1.6
+- react: ^19.2.4
+- react-dom: ^19.2.4
+- typescript: ^5.9.3
+
+样式相关:
+- tailwindcss: ^4.1.18
+- autoprefixer: ^10.4.24
+- postcss: ^8.5.6
+- clsx: ^2.1.1
+- tailwind-merge: ^3.4.0
+
+UI组件:
+- lucide-react: ^0.563.0
+
+开发依赖:
+- eslint: ^9.39.2
+- eslint-config-next: ^16.1.6
+- @types/node: ^25.2.2
+- @types/react: ^19.2.13
+- @types/react-dom: ^19.2.3
+
+文件统计
+========
+
+总计文件: ~30个
+TypeScript文件: 15个
+配置文件: 8个
+文档文件: 4个
+数据文件: 1个
+
+代码行数估算:
+- TypeScript: ~1500行
+- JSON数据: ~200行
+- 配置文件: ~100行
+- 文档: ~1000行
+
+快速导航
+========
+
+📖 查看完整说明: README.md
+🚀 快速开始: QUICKSTART.md
+📊 实现总结: PROJECT_SUMMARY.md
+🔍 验证环境: npm run verify
+▶️  启动开发: npm run dev
+🏗️  构建生产: npm run build

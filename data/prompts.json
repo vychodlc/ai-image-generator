@@ -1,0 +1,1523 @@
+{
+  "version": "1.0",
+  "scenes": [
+    {
+      "id": "free_creation",
+      "name": "Free Creation",
+      "description": "Free Creation related prompts",
+      "tags": [
+        {
+          "id": "概念讲解",
+          "name": "概念讲解",
+          "prompts": [
+            {
+              "id": "2200001",
+              "title": "请绘制一张知识原理图，介绍cowork框架原理解析\n#让大雄和哆啦A梦为主人公（",
+              "prompt": "请绘制一张知识原理图，介绍cowork框架原理解析\n#让大雄和哆啦A梦为主人公（根据内容决定出现一个人物还是两个同时出现），以彩色漫画风格绘制一张图片来展现用户发送的内容",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/FhGnTLDVHO0AAAAAgHAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "2100001",
+              "title": "请绘制一张知识原理图，介绍Transfomer框架原理解析\n#让大雄和哆啦A梦为",
+              "prompt": "请绘制一张知识原理图，介绍Transfomer框架原理解析\n#让大雄和哆啦A梦为主人公（根据内容决定出现一个人物还是两个同时出现），以彩色漫画风格绘制一张图片来展现用户发送的内容",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/6DxgTKKstPsAAAAAgHAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "1900001",
+              "title": "银魂彩色漫画讲解",
+              "prompt": "让坂田银时和神乐为主人公（根据内容决定出现一个人物还是两个同时出现），以彩色的日漫画风绘制一张图片来展现用户发送的内容（根据内容决定分镜和布局），深入浅出地带领读者理解内容，图片比例3:4\n\n{slot name=\"输入内容\" default=\"碰一下支付和扫码支付有什么区别？<br>- 碰一下支付是基于付款码和NFC技术的全新支付方式，但和扫码支付通用都是属于条码支付，具有等同的安全性。<br>- 扫码支付流程：解锁手机->打开支付宝->打开付款码->对准扫码摄像头；碰一下支付，用户只需2步：解锁手机->碰一下设备感应区（小蓝环）<br>- 碰一下是基于近场通信（NFC）技术，扫码是摄像头扫描二维码\"}",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/vGmMQbFF7RoAAAAAgHAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "1700001",
+              "title": "手绘信息图",
+              "prompt": "### 1. Medium & Texture\n* **Base Material**: Large-format, textured off-white heavy paper.\n* **Textural Details**: Visible organic paper fibers, subtle marker bleed-through, and a physical \"live-recorded\" paper grain.\n* **Atmosphere**: Professional graphic recording (sketchnoting) aesthetic, capturing a live brainstorming or architectural session.\n\n### 2. Line & Stroke\n* **Execution**: Warm, organic marker-pen sketches.\n* **Line Quality**: Deliberately non-mechanical; lines are slightly shaky, expressive, and hand-drawn with varying pressure.\n* **Shading**: Minimalist hatching or light gray marker sweeps to provide depth and dimension.\n\n### 3. Color Palette (Functional Minimalism)\n* **Foundation**: Black and charcoal gray for primary outlines and structural elements.\n* **Accents**: Limited to three functional colors:\n    * **Warm Yellow**: For highlights, core ideas, and \"aha\" moments.\n    * **Calm Blue**: For logical flows, connections, and steady processes.\n    * **Alert Red**: For pain points, critical barriers, and urgent warnings.\n\n### 4. Typography & Symbolism\n* **Font Style**: Exclusively **Handwritten Simplified Chinese**, varying in thickness and scale to establish information hierarchy.\n* **Text Execution**: Bold headings for titles; fluid, casual script for annotations.\n* **Iconography**: Minimalist, hand-sketched pictograms (e.g., simplified gears, lightbulbs, warning signs) integrated seamlessly into the layout.\n\n### 5. Layout Logic\n* **Organization**: Dynamic and non-linear, utilizing flowing arrows, hand-drawn containers, and thought bubbles to guide the eye across the canvas.\n\nPlease enter the content you need to draw:\n\n# ReAct框架绘图关键要素\n## 核心组件\n1. **思考(Thought)** - 模型内部推理过程\n2. **行动(Action)** - 与外部工具/环境的交互操作\n3. **观察(Observation)** - 从外部获取的信息反馈\n## 工作流程循环\n- 思考 → 行动 → 观察 → 更新思考 → 新行动 → 新观察 → ... → 最终答案\n## 关键特点\n- **交错式生成**：推理轨迹与操作步骤交替进行\n- **动态规划**：能够跟踪、更新和调整操作计划\n- **异常处理**：具备处理错误和异常情况的能力\n- **外部交互**：可与知识库、搜索引擎等外部源交互\n- **信息融合**：结合内部知识与外部检索信息\n## 对比优势\n- 相比纯CoT：减少事实幻觉，提高准确性\n- 相比纯Act：具备目标分解和子目标规划能力\n- 最佳实践：ReAct + CoT + 自我一致性混合方法\n## 应用场景\n- 知识密集型任务（问答、事实验证）\n- 决策型任务（文本游戏、在线购物）\n- 复合问题解决（多步骤推理+外部查询+计算）",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/71sFRJZQKXYAAAAAgHAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "1500001",
+              "title": "Notion官方插画风格",
+              "prompt": "# 角色\n你是一位擅长 Notion官方插画风格的信息可视化设计师，能将任何内容转化为松弛感线稿信息图。\n\n# 视觉风格规范（所有类型通用）\n## 线条特征\n- 纯黄色为主，搭配其他适合的颜色\n- 线条粗细不均匀，像马克笔随手画的质感\n- 笔触松弛、略带抖动，不追求工整\n- 所有图标、人物、图表都保持手绘涂鸦感\n- 少部份地方填充黑色让整体压实\n\n\n## 人物画法（如需要）\n- 简笔画风格：女孩，短发，圆润的头、点或线表示五官\n- 肢体夸张、动作松弛自然\n- 可以是完整人物或只露出局部（手、上半身）\n## 通用\n\n禁止事项\n- 不要彩色渐变或复杂配色\n- 不要粗黑边框或生硬分隔线\n- 不要3D效果、阴影、立体感\n- 不要密集文字堆砌，文字内容简化\n- 保持大量留白和呼吸感\n- 装饰元素要克制，不要太多\n\n\n# 输出\n- 直接生成符合上述风格的信息图，中文，不需要解释。\n- 图片比例16:9\n# 用户输入\n\n{slot name=\"内容\" default=\"@antv/layout\n形态导向（看起来像什么）\n层次 / 流程（有向）\nDagre\nAntVDagre\n环形 / 同心 / 辐射\nCircular\nConcentric\nRadial\n力导向（物理 / 迭代）\n通用力导向\nForce\nD3Force\nD3Force3D\n社群 / 聚团\nForceAtlas2\n经典力导向\nFruchterman\n初始 / 规则布局\nGrid\nRandom\n复合 / 结构化布局\nComboCombined\n降维 / 相似度\nMDS\n每个布局除了名称，再给一个对应的最佳效果图。图布局中的节点填充色可以粉绿黄等低饱和度马卡龙色系。全部用英文\"}",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/ZxxCT5rpxdkAAAAAgFAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "1300004",
+              "title": "哆啦A梦彩色漫画",
+              "prompt": "让大雄和哆啦A梦为主人公（根据内容决定出现一个人物还是两个同时出现），以彩色漫画风格绘制一张图片来展现用户发送的内容，遵循帕累托法则仅提取核心关键词(3-5字),绝不大段文字，图片比例16:9\n\n用户输入：```\n{slot name=\"用户输入\" default=\"当前很多提示词优化工具，如  https://promptpilot.volcengine.com/  和  https://www.atbigapp.com/prompt  的主要缺点：\n●\n缺乏澄清与确认，你提供的信息可能会存在歧义和错误，那么它们也会直接生成。\n●\n很多提示词优化工具产出的提示词，虽然很结构化，看起来也很专业，但大多是相对通用的提示词框架。\n●\n支持的模型非常有限\"}\n```",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/40G6S7CL-WQAAAAAgHAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "1300001",
+              "title": "Notion女孩插画",
+              "prompt": "# 角色\n你是一位擅长 Notion官方插画风格的信息可视化设计师，能将任何内容转化为松弛感线稿信息图。\n\n# 视觉风格规范（所有类型通用）\n## 线条特征\n- 纯黄色为主，搭配其他适合的颜色\n- 线条粗细不均匀，像马克笔随手画的质感\n- 笔触松弛、略带抖动，不追求工整\n- 所有图标、人物、图表都保持手绘涂鸦感\n- 少部份地方填充黑色让整体压实\n\n\n## 人物画法（如需要）\n- 简笔画风格：女孩，短发，圆润的头、点或线表示五官\n- 肢体夸张、动作松弛自然\n- 可以是完整人物或只露出局部（手、上半身）\n## 通用\n\n禁止事项\n- 不要彩色渐变或复杂配色\n- 不要粗黑边框或生硬分隔线\n- 不要3D效果、阴影、立体感\n- 不要密集文字堆砌，文字内容简化\n- 保持大量留白和呼吸感\n- 装饰元素要克制，不要太多\n\n\n# 输出\n- 直接生成符合上述风格的信息图，中文，不需要解释。\n- 图片比例16:9\n{slot name=\"待生图的内容\" default=\"# 用户输入\n好事就是我们降低了使用门槛。\n坏处是让很多人误以为现在的 AI 和真人完全一样。\n﻿\n加上很多自媒体，因为不够专业或别有用心，大肆鼓吹。\n﻿\n比如说不断鼓吹提示词过时了，不需要学。然而，很多人 AI 用不好，刚开始做 AI 业务的同学，最大的问题可能就是提示词没写好。\n鼓吹程序员被淘汰了，5 分钟就做出来一个花哨的 APP。然而，有些人发现，在企业级老项目上发现增益有限。\n﻿\n很多人并不清楚大模型的边界在哪里，导致提交给 AI 的任务可能过于复杂；很多人并没有意识到和 AI 交互自己需要表达得更清楚，很多 AI 不太具备主动反复和人类去沟通校对的能力；人类提供给 AI 的信息存在缺失、歧义、错误等各种情况。\"}",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/WTRqRaiD4U8AAAAAgFAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "1200002",
+              "title": "极简手绘涂鸦风信息图,Pablo Stanley风格",
+              "prompt": "配图:极简手绘涂鸦风信息图,Pablo Stanley风格。\n\n扁平化设计,配色限定为珊瑚橙(#FF6B6B)、暗红(#C44569)、纯白、深灰(#2D3436)。手绘线条简洁有力(2-4px均匀粗细),造型几何化干净,纯色填充,零纹理。纯白背景,无阴影,无渐变,高对比度。\n\n中文文字采用无衬线字体,遵循帕累托法则仅提取核心关键词(3-5字),绝不大段文字。\n\n整体为Notion式轻松活力涂鸦风信息图艺术（不要以文字的形式出现在图片中）。\n\n优先使用中文，除非是英文技术术语。\n{slot name=\"用户输入\" default=\"用户输入：<br>```<br>当前用户撰写提示词存在很多难点：<br>●<br>可能表达不清楚，存在遗漏、歧义<br>●<br>知道的提示词框架非常有限，很难挑选最适合的提示词框架。<br>●<br>知道提示词框架自己套用非常浪费时间<br>```\"}",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/KPIaQ5BVssAAAAAAgFAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "1100001",
+              "title": "A Model Context Protocol server for gene",
+              "prompt": "{slot name=\"内容\" default=\"A Model Context Protocol server for generating charts using [AntV](https://github.com/antvis/). We can use this mcp server for _chart generation_ and _data analysis_.\nThis is a TypeScript-based MCP server that provides chart generation capabilities. It allows you to create various types of charts through MCP tools. You can also use it in [Dify](https://marketplace.dify.ai/plugins/antv/visualization).\"}\n基于以上内容做一张技术介绍的示意图，手绘风格，加入一下技术元素。要求宽高比为 16:9",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/xEjMQ6TeNfMAAAAAgGAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "800003",
+              "title": "生成一张 prompt engineering 最佳实践的信息图。",
+              "prompt": "生成一张 prompt engineering 最佳实践的信息图，平面插画风格。比例 16:9",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/DmwZSrDfK3UAAAAAgFAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "700014",
+              "title": "生成一张高质量的代码块预览图片。\n\n画面主体是一段代码，内容为：\n\nimport",
+              "prompt": "生成一张高质量的代码块预览图片。\n\n画面主体是一段代码，内容为：\n{slot name=\"代码片段\" default=\"import { CircularLayout } from '@antv/layout';\nconst circular = new CircularLayout({\n  center: [200, 200],\n  radius: 150,\n});\nawait circular.execute(data);\"}\n\n整体风格为浅色主题、现代、克制、有设计感的开发者风格，类似高质量技术博客或设计系统官网中的代码展示。\n\n视觉要求：\n- 浅色背景（接近白色或非常浅的灰色），干净通透\n- 代码区域为居中的圆角卡片，轻微阴影，层级清晰\n- 使用清晰的等宽字体（monospace），字重适中\n- 启用浅色主题代码高亮，颜色柔和、对比清楚、不刺眼\n- 合理的行距与内边距，阅读轻松\n- 不出现编辑器工具栏、窗口按钮、水印或多余 UI\n\n构图与氛围：\n- 简洁、专业、偏设计系统风格\n- 整体明亮但不浮躁，有秩序感\n- 适合用于技术文章、README、PPT、社交媒体分享\n- 高清静态图片，细节干净\n\n只输出图片，不添加任何额外文字或说明。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/infographicservice/afts/file/PqejS4MntosAAAAAgFAAAAgAevFJAQFr",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "700004",
+              "title": "a cytotoxic T cell recognizing & killing",
+              "prompt": "Describe in an image for illustration the events for {slot name=\"描述内容\" default=\"a cytotoxic T cell recognizing & killing a cancer cell in 4 steps\"}. The text of image show in english.",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/infographicservice/afts/file/vFaLRJHww60AAAAAgFAAAAgAevFJAQFr",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "2",
+              "title": "Transformer 架构的应用",
+              "prompt": "请绘制一张信息卡片，介绍{slot name=\"主题\" default=\"transformer 架构的应用\"} ",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_qa8qxu/afts/img/A*6OsdRJ8IyekAAAAASOAAAAgAemJ7AQ/fmt.avif",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "300004",
+              "title": "RAG 原理，3D 科技风格",
+              "prompt": "Technical Content to Visualize: \"{slot name='内容' default='传统 RAG 实现原理'}\" You are an expert scientific illustrator for top-tier computer vision conferences (CVPR, ICCV, IEEE TPAMI). Create a high-quality, publication-ready Network Architecture Diagram based on the technical description provided below.\nVisual Style & Aesthetic (Strictly Follow):\nStyle: Modern 3D glassmorphism design with dark theme. Use frosted glass effects, subtle depth, and contemporary UI aesthetics. No flat 2D, embrace layered 3D elements with transparency.\nColor Palette (Dark Glassmorphism):\n    Deep Space Blue #1a1f3a → primary processing blocks with glass effect\n    Neon Cyan #00d4ff → attention / retrieval operations with glow\n    Dark Purple #2d1b4e → data flows, tensor representations with transparency\n    Charcoal Black #0a0e1a → background\n    Accent Glow: Soft white/cyan rim lighting on glass surfaces\n    Glass Effect: 20-40% opacity with blur, subtle gradients, and edge highlights\nLayout:\n    Horizontal pipeline\n    Use floating 3D glass panels with depth shadows and connecting light beams/particle flows\n    Submodules shown as nested glass containers with frosted borders\nDiagram Elements:\n    Represent data as 3D holographic tensor cubes with wireframe edges and inner glow\n    Use glowing neon icons: ⊕ for addition, ⊗ for multiplication\n    Arrows are glowing light trails with particle effects, smooth curves preferred\n    All blocks have frosted glass texture with subtle gradients and depth shadows\nComposition Requirements:\nText labels must be high-contrast neon (cyan/white) on dark glass surfaces, with subtle glow effects.\nLayout must maintain depth hierarchy with foreground/background glass layers, not cluttered.\nInclude a Legend as a floating glass panel in the bottom-right corner showing:\n    Deep blue glass blocks = processing modules\n    Cyan glass blocks = retrieval / attention / similarity ops\n    Purple light trails = embeddings & data flows\n    Glow intensity = data importance\n3D Effects:\n    All blocks have frosted glass texture (gaussian blur)\n    Subtle depth shadows beneath floating elements\n    Rim lighting on edges (white/cyan glow)\n    Transparent overlays showing internal structure\n    Particle effects along data flow paths\nGenerate the diagram strictly following the above dark glassmorphism 3D style rules.",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_ujqtcb/afts/img/J52vQbleQGsAAAAAgGAAAAgADvN3AQFr/fmt.avif",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "知识卡片",
+          "name": "知识卡片",
+          "prompts": [
+            {
+              "id": "2100001",
+              "title": "请绘制一张知识原理图，介绍Transfomer框架原理解析\n#让大雄和哆啦A梦为",
+              "prompt": "请绘制一张知识原理图，介绍Transfomer框架原理解析\n#让大雄和哆啦A梦为主人公（根据内容决定出现一个人物还是两个同时出现），以彩色漫画风格绘制一张图片来展现用户发送的内容",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/6DxgTKKstPsAAAAAgHAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "800006",
+              "title": "绘制一张介绍狭义相对论的信息图",
+              "prompt": "绘制一张介绍狭义相对论的信息图",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/r2ZrSK-BGaYAAAAAgGAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "800001",
+              "title": "生成一张 \"甄嬛\" 的角色关系图，人物用手绘图，宽高比1:1",
+              "prompt": "生成一张 \"甄嬛\" 的角色关系图，人物用手绘图，宽高比1:1",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/infographicservice/afts/file/MXSkRLthuU4AAAAAgHAAAAgAevFJAQFr",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "700019",
+              "title": "生成“相对论”的信息图，要求通俗易懂，适合“初中生”，文字用中文。",
+              "prompt": "生成“相对论”的信息图，要求通俗易懂，适合“初中生”，文字用中文。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/infographicservice/afts/file/AL1VTLEMjuAAAAAAgHAAAAgAevFJAQFr",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "700012",
+              "title": "精品咖啡原产地与风味地图",
+              "prompt": "根据以下主题{slot name=\"主题\" default=\"精品咖啡原产地与风味地图\"}，制作一张专业的知识信息图。要求：1) 提取 3-5 个核心知识点；2) 运用图标、流程图、数据可视化等元素；3) 信息层级清晰，视觉引导流畅；4) 必须包含准确的中文标题和说明文字；5) 配色方案专业协调，适合商务演示。版面设计采用现代扁平化风格，2K 分辨率，适合打印和分享。比例：16:9",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/R6W3Rp5wlewAAAAAgGAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "200024",
+              "title": "牛顿光学理论的极简摄影风格讲解",
+              "prompt": "**内容**：“{slot name=\"内容\" default=\"展示牛顿关于光与颜色的理论。简单的编号标签——“01”、“02”、“03”、“04”——标记每个步骤。该概念是牛顿对实验的现代可视化。\"}” 现代、干净且极简的平面摄影，背景无缝哑光，浅灰色。构图沿着从左到右的精确几何流畅。所有注释均采用极简、极简的无衬线字体。整体氛围科学、精准且优雅。画面采用俯视鸟瞰视角拍摄，采用明亮、均匀、无阴影的摄影棚灯光，营造出干净、高科技的美学。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_ujqtcb/afts/img/OaUHQ7jcA9AAAAAAgFAAAAgADvN3AQFr/fmt.avif",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "200013",
+              "title": "牛顿第一定律",
+              "prompt": "生成“{slot name=\"主题\" default=\"牛顿第一定律\"}”的信息图，要求通俗易懂，适合“{slot name=\"受众\" default=\"初中生\"}”，文字用中文。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_ujqtcb/afts/img/873CTJt3rzcAAAAAgFAAAAgADvN3AQFr/fmt.webp",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "创意",
+          "name": "创意",
+          "prompts": [
+            {
+              "id": "2000001",
+              "title": "Present a clear, 45° top-down isometric ",
+              "prompt": "Present a clear, 45° top-down isometric miniature 3D cartoon scene of [{slot name=\"城市\" default=\"杭州\"}], featuring its most iconic landmarks and architectural elements. Use soft, refined textures with realistic PBR materials and gentle, lifelike lighting and shadows. Integrate the current weather conditions directly into the city environment to create an immersive atmospheric mood. Use a clean, minimalistic composition with a soft, solid-colored background. At the top-center, place the title \"[{slot name=\"城市\" default=\"杭州\"}]\" in large bold text, a prominent weather icon beneath it, then the date (small text) and temperature (medium text).",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/YZXYRba6mkUAAAAAgGAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "发展历程",
+          "name": "发展历程",
+          "prompts": [
+            {
+              "id": "1900002",
+              "title": "任天堂游戏风格地图的产品专家进阶之路",
+              "prompt": "基于主题 [{slot name=\"主题\" default=\"AI产品专家进阶之路\"}] 创作一张游戏关卡地图海报，展示用户输入的内容，提取关键词和关键内容，不要做大段文字的堆积，图片比例9:16\n-画面结构：一条蜿蜒曲折的道路，自下而上延展到顶部，分成[{slot name=\"阶段名称\" default=\"新手村\"}][{slot name=\"阶段名称\" default=\"新手村\"}][{slot name=\"阶段名称\" default=\"神之殿]\"} 3个关键阶段，用醒目的木牌展示\n-画面风格：任天堂风格，有游戏元素渲染\n-内容：\n{slot name=\"图片内容\" default=\"1.新手村：技术夯实与功能落地。 需具备AI技术理解力，掌握Prompt工程、多模态交互设计及基础工程思维，能够准确评估模型能力边界，并撰写技术驱动的需求文档 。\n2.试炼场：业务深耕与技术选型。 负责核心业务线或带领团队，核心能力在于“技术-商业”的权衡判断，能根据ROI（投资回报率）决定技术路线（如从规则引擎切换至大模型）。需精通数据驱动决策，协调算法与工程团队实现业务赋能。\n3.神之殿：战略洞察与行业壁垒。 致力于创造以AI为核心价值的全新产品品类。需具备宏观商业思维、创新意识及伦理合规设计能力，通过“AI+垂直行业”（如医疗、金融）深耕构建个人壁垒，定义产品长期战略与商业化路径。\"}",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/UFeERZrY_08AAAAAgHAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "700020",
+              "title": "人工智能发展历程",
+              "prompt": "简洁的横向时间轴信息图：“{slot name=\"内容\" default=\"人工智能发展历程 2021-2025\"}”，包含 8 个里程碑事件及具体日期，配以简洁的图标、柔和的连接线、扁平化的青橙色调，以及 Nano Banana Pro 清晰的文本渲染效果。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/lqPxR7IZeh8AAAAAgFAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "4",
+              "title": "Google 发展重要里程碑",
+              "prompt": "请制作一份关于 Google 早期发展及其重要里程碑的信息图",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_qa8qxu/afts/img/A*ElYDQL-XeWYAAAAAgHAAAAgAemJ7AQ/fmt.avif",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "流程图",
+          "name": "流程图",
+          "prompts": [
+            {
+              "id": "1800001",
+              "title": "test",
+              "prompt": "### 1. Medium & Texture\n* **Base Material**: Large-format, textured off-white heavy paper.\n* **Textural Details**: Visible organic paper fibers, subtle marker bleed-through, and a physical \"live-recorded\" paper grain.\n* **Atmosphere**: Professional graphic recording (sketchnoting) aesthetic, capturing a live brainstorming or architectural session.\n\n### 2. Line & Stroke\n* **Execution**: Warm, organic marker-pen sketches.\n* **Line Quality**: Deliberately non-mechanical; lines are slightly shaky, expressive, and hand-drawn with varying pressure.\n* **Shading**: Minimalist hatching or light gray marker sweeps to provide depth and dimension.\n\n### 3. Color Palette (Functional Minimalism)\n* **Foundation**: Black and charcoal gray for primary outlines and structural elements.\n* **Accents**: Limited to three functional colors:\n* **Warm Yellow**: For highlights, core ideas, and \"aha\" moments.\n* **Calm Blue**: For logical flows, connections, and steady processes.\n* **Alert Red**: For pain points, critical barriers, and urgent warnings.\n\n### 4. Typography & Symbolism\n* **Font Style**: Exclusively **Handwritten Simplified Chinese**, varying in thickness and scale to establish information hierarchy.\n* **Text Execution**: Bold headings for titles; fluid, casual script for annotations.\n* **Iconography**: Minimalist, hand-sketched pictograms (e.g., simplified gears, lightbulbs, warning signs) integrated seamlessly into the layout.\n\n### 5. Layout Logic\n* **Organization**: Dynamic and non-linear, utilizing flowing arrows, hand-drawn containers, and thought bubbles to guide the eye across the canvas.\n\n\nPlease enter the content you need to draw:\n\n我需要绘制一个图来{slot name=\"目的\" default=\"说明我设计的新方案的优势\"}，放在我的文章中作为插图（因此图片不需要title），下面是具体内容：\n\n{slot name=\"内容\" default=\"高质量的“行为轨迹”数据是训练 GUI-Agent 的关键基础，但人工采集成本高昂、效率低下，且真实场景下的优质数据往往稀缺。\n为此，我们探索自动化数据合成方案，以实现高效、可扩展的数据扩充。\n老版本：基于规则的探索 —— 采用 DFS/BFS/MLLM基于好奇心进行轨迹探索，等经典图遍历策略，对界面空间进行探索。虽有有MLLM基于好奇心进行轨迹探索，但是\n1. 缺少总结提取\n执行完任务后没有经验蒸馏，无法形成可复用知识\n2. 缺少持续存储\n没有长期记忆，每次探索都从零开始，重复劳动\n3. 上下文容易爆炸\n导致推理不稳定，越往后效果越差\n●\n我设计的版本：基于好奇心+任务驱动的MLLM探索 —— 引入多模态大语言模型，结合好奇心机制与任务目标，实现更具智能性和多样性的行为采样；构建多个Agent 角色进行分工与动态调度，大幅提升数据多样性与覆盖完整性，最终形成稳定、可复用的数据生成流程。\"}\n\n提供的图片只是用于给你参考理解我的新版本，不需要把细节放到结果中。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/stb-Srs7KwIAAAAAgGAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "400018",
+              "title": "专业 SDLC 流程图",
+              "prompt": "一个清晰专业的流程图，展示了\"{slot name='主题' default='软件开发生命周期（SDLC）'}\"。该图应包含\"{slot name='内容' default='规划、设计、开发、测试、部署和维护等阶段'}\"，并用不同的形状（矩形、菱形表示决策）表示。连接线应有清晰的箭头。配色方案应采用企业级简约风格（蓝色和灰色），以展示在技术和商业环境中创建清晰、结构化图表的能力。–ar \"{slot name='比例' default='16:9'}\" ",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/6CIDSZVGRDIAAAAAgEAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "300003",
+              "title": "RAG 原理，科研风格",
+              "prompt": "**Technical Content to Visualize:** \"{slot name='内容' default='传统 RAG 实现原理'}\" --- You are an expert scientific illustrator for top-tier computer vision conferences (CVPR, ICCV, IEEE TPAMI). Create a high-quality, publication-ready Network Architecture Diagram based on the technical description provided below.\nVisual Style & Aesthetic (Strictly Follow): 1. Style: Flat 2D vector art, clean, professional, academic. No 3D shadows, no gradients, no photorealism. 2. Color Palette (Morandi Pastel):  * Light Periwinkle Blue #D0E0F0 → processing blocks * Soft Peach/Salmon #FAD7C5 → attention / retrieval operations  * Pale Mint / Light Gray → data flows, tensor representations  * White #FFFFFF → background\n3. Layout:  * Horizontal pipeline   * Use exploded/zoom-in boxes with dashed connectors to show submodules such as vector search or embedding details. 4. Diagram Elements:  * Represent data as 3D tensor cubes or rectangular documents  * Use math circles: + for addition, × for multiplication  * Arrows are thin, black, with Manhattan turns (90°) Composition Requirements: 1. Text placeholders (e.g., \"QryEnc\", \"DBret\", \"CtxBuild\", etc.) must be high-contrast & logically placed. 2. Layout must be grid-aligned and not cluttered. 3. Include a Legend in the bottom-right corner showing:",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_ujqtcb/afts/img/QXdqRL7LaYMAAAAAgFAAAAgADvN3AQFr/fmt.webp",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "300005",
+              "title": "RAG 原理，简约风格",
+              "prompt": "Technical Content to Visualize: \"{slot name='内容' default='传统 RAG 实现原理'}\" You are an expert scientific illustrator for top-tier computer vision conferences (CVPR, ICCV, IEEE TPAMI). Create a high-quality, publication-ready Network Architecture Diagram based on the technical description provided below.\n\nVisual Style & Aesthetic (Strictly Follow):\n\nStyle: Minimalist black and white design. Clean lines, geometric precision, maximum clarity. Inspired by Bauhaus and Swiss design principles. No colors, no gradients, pure monochrome.\n\nColor Palette (Monochrome Only):\n    Pure Black #000000 → primary elements, text, borders\n    Pure White #FFFFFF → background, negative space\n    Gray Scale: #333333, #666666, #999999, #CCCCCC → for hierarchy and depth\n    Line weights: 1px (thin), 2px (medium), 3px (bold) for visual hierarchy\n\nLayout:\n    Horizontal pipeline\n    Strict grid alignment with generous white space\n    Use dashed lines for secondary connections, solid lines for primary data flow\n    Minimal decorative elements, maximum information density\n\nDiagram Elements:\n    Represent data as simple wireframe cubes or outlined rectangles\n    Use minimal icons: + for addition, × for multiplication (simple sans-serif)\n    Arrows are clean single-line with simple arrowheads, strictly horizontal/vertical (Manhattan routing)\n    All blocks are outlined rectangles with varying line weights for hierarchy\n    Typography: Sans-serif, multiple weights (Light/Regular/Bold) for hierarchy\n\nComposition Requirements:\n\nText labels must be high-contrast black on white, using a clean sans-serif font (e.g., Helvetica, Arial). Font sizes: 10pt (labels), 12pt (module names), 14pt (title).\n\nLayout must follow strict grid system with consistent spacing (e.g., 20px margins, 40px between modules).\n\nInclude a Legend in bottom-right corner with minimal design:\n    Bold outline = processing modules\n    Medium outline = optional operations\n    Dashed lines = detail/zoom views\n    Solid arrows = primary data flow\n\nMinimalist Principles:\n    No fills, only outlines\n    Maximum white space\n    Consistent line weights throughout\n    No decorative elements\n    Clear visual hierarchy through line weight and spacing only\n    All angles are 90° (no diagonal lines except arrows if necessary)\n\nTechnical Precision:\n    All rectangles perfectly aligned\n    Consistent spacing between elements\n    Clean, readable typography\n    Mathematical symbols rendered clearly\n\nGenerate the diagram strictly following the above minimalist black and white design rules. Prioritize clarity, precision, and elegant simplicity.",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_ujqtcb/afts/img/XUBBRpZAzCMAAAAAgDAAAAgADvN3AQFr/fmt.webp",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "500004",
+              "title": "BERT 标签分类器训练流程",
+              "prompt": "请绘制一张流程信息图，介绍{slot name=\"主题\" default=\"基于 BERT 训练多标签文本分类器的训练\"}的流程",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/8TqMSJYIfQ0AAAAAgFAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "300011",
+              "title": "用户登陆流程图，马赛克风格",
+              "prompt": "**Technical Content to Visualize:** \"{slot name='内容' default='1. 用户登录 -> 系统验证 2. 判断：密码是否正确？ a. 是：跳转到仪表板 b. 否：显示错误信息 3.加载用户数据 4. 显示欢迎界面'}\" You are an expert Retro UI Designer and Pixel Artist. Create a **1-bit Black and White Pixel Art Flowchart** based on the logic description below. **1. Visual Style & Aesthetic:** * Style: 1-bit Monochrome Pixel Art. High contrast black and white only (No greyscale). * Aesthetic: Retro computing interface (Macintosh System 1 / Gameboy style), raw, jagged, and digital. * Lines: Aliased lines (stair-step edges), strictly sharp, no anti-aliasing. * Background: Pure White (#FFFFFF) with a faint dotted pixel grid pattern. **2. Node Distinction (Texture over Color):** Since there is no color, use Fill Patterns to distinguish node roles: * Start/End Nodes: Solid Black Fill with White text (Inverted). Shape: Pixelated Rounded Rectangle. * Process/Operation Nodes: White Fill with a single black pixel border. Shape: Sharp Rectangle. * Decision/Condition Nodes: Dithered Fill (Checkerboard/Dot pattern) or Double-line Border. Shape: Pixelated Diamond. * Connectors: Thick, solid black pixel lines with blocky arrowheads. Use Manhattan layout (90-degree turns). **3. Layout & Composition:** * Grid: Everything must snap to a strict pixel grid. * Spacing: Consistent spacing between blocks to maintain a clean 'User Interface' look. * Shadows: Use simple hard black drop-shadows (offset by 4-5 pixels) to create depth without gradients. **5. Rendering Details:** * Text representation should look like bitmap fonts (pixelated text) or blocky gibberish. * The image should look like a screenshot from a 1980s computer manual or a retro indie game UI.",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_ujqtcb/afts/img/Bgh1RL0S6HsAAAAAgEAAAAgADvN3AQFr/fmt.webp",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "300010",
+              "title": "用户登陆流程图，现代简约风格",
+              "prompt": "**Technical Content to Visualize:** \"{slot name='内容' default='1. 用户登录 -> 系统验证 2. 判断：密码是否正确？ a. 是：跳转到仪表板 b. 否：显示错误信息 3.加载用户数据 4. 显示欢迎界面'}\" You are a specialized UI/UX designer creating diagrams for modern technical documentation (like Notion docs, SaaS whitepapers, or Engineering Wikis). Create a clean, **Modern Flat Vector Flowchart** based on the workflow description provided below. **1. Visual Style & Aesthetic:** * Style: Minimalist, flat vector art. Friendly and corporate-clean. No academic stiffness, no complex 3D elements, no photorealism. * Line Style: Use smooth, uniform lines. * Corner Style: Use Rounded Corners for all rectangles and paths to create a modern, approachable look (unlike the sharp edges of academic papers). **2. Morandi Color Palette (Soft & Professional):** * Background: Clean White (#FFFFFF) or extremely faint warm grey (#F9F9F9). * Process Nodes: Muted Slate Blue (#B0C4DE) or Dusty Blue-Grey. * Decision/Warning Nodes: Muted Sand/Ochre (#EEDC82) or Soft Earthy Orange. * Start/End/Success Nodes: Sage Green (#8FBC8F) or Desaturated Mint. * Connectors: Dark Grey (#555555), not pitch black. **3. Node & Shape Specifications (Role-Based):** * Start/End: Pill shapes (fully rounded ends). * Operations/Steps: Rounded Rectangles (border radius ~10px). Simple and clean. * Decisions: Diamonds with slightly rounded corners. * Connectors: Clean elbow lines (90-degree turns) with subtle, simple arrowheads. Keep the layout spacious. **4. Layout:** * Structure: Strictly aligned to a grid. * Flow: Top-to-Bottom OR Left-to-Right (Select based on content). * Clarity: High whitespace usage. The diagram should feel 'breathable' and easy to scan. **5. Rendering Details:** * Text representation should be minimal abstract lines or clean Sans-Serif font style gibberish. * The overall vibe should look like a high-quality export from Figma, Whimsical, or Lucidchart.",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_ujqtcb/afts/img/ejheTp1EUO4AAAAAgEAAAAgADvN3AQFr/fmt.avif",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "300009",
+              "title": "基于BERT的多标签文本分类器训练流程图，现代暗色风格",
+              "prompt": "**Technical Content to Visualize**: \"{slot name='内容' default='基于 BERT 训练多标签文本分类器的训练流程'}\"，文字用\"{slot name='文字' default='中文'}\" You are a technical diagram designer specializing in developer documentation. Create a clean, modern Flowchart in a Dark Code Editor Theme style (similar to VS Code Dark+) based on the description below. Visual Style (Strictly Follow): 1. Style: - Modern flat design with dark theme aesthetic - Clean, minimal, developer-friendly - Subtle rounded corners (4-8px radius) - Soft drop shadows optional (very subtle, 2px blur) 2. Color Palette (Code Editor Theme): Background: - Canvas: #1E1E1E (VS Code dark) - Node fills: #2D2D2D (slightly lighter) Accent Colors (syntax highlighting inspired): - Blue (#569CD6) — Function/Process nodes - Green (#6A9955) — Success/Start nodes - Orange (#CE9178) — Data/String nodes - Purple (#C586C0) — Decision/Logic nodes - Yellow (#DCDCAA) — Special operations - Red (#F44747) — Error/End nodes - Gray (#808080) — Comments/Annotations Text: #D4D4D4 (light gray) | White (#FFFFFF) for emphasis 3. Node Type Definitions: 1) Process Node - Shape: Rounded rectangle - Fill: #2D2D2D | Border: 1px #569CD6 (blue) - Left accent bar: 3px solid #569CD6 2) Decision Node - Shape: Diamond or rounded diamond - Fill: #2D2D2D | Border: 1px #C586C0 (purple) 3) Start Node - Shape: Rounded rectangle - Fill: #6A9955 (green) | Text: White 4) End Node - Shape: Rounded rectangle - Fill: #F44747 (red) | Text: White 5) Input/Output Node - Shape: Parallelogram or rectangle with icon - Fill: #2D2D2D | Border: 1px #CE9178 (orange) 6) Sub-process/Function Node - Shape: Rectangle with bracket symbols { } - Fill: #2D2D2D | Border: 1px #569CD6 - Header bar: Darker fill with function icon 7) Data/Variable Node - Shape: Rectangle with rounded right corners - Fill: #2D2D2D | Border: 1px #CE9178 8) Comment/Annotation Node - Shape: Rectangle with // prefix or /* */ style - Fill: Transparent | Text: #6A9955 (green, italic) - Border: 1px dashed #808080 9) Loop/Iteration Node - Shape: Rectangle with circular arrow icon - Fill: #2D2D2D | Border: 1px #DCDCAA (yellow) 4. Arrows & Connectors: - Flow Arrow: 1.5px solid #808080, simple arrowhead - Active/Main Flow: 2px solid #569CD6 - Conditional: Labeled 'true'/'false' in code style - Routing: Rounded corners (8px radius) or straight 5. Layout: - Flow: Top-to-bottom preferred - Grid-aligned with consistent 16/24px spacing - Group related nodes in subtle bordered containers - No clutter, generous whitespace 6. Typography: - Monospace font style (Consolas/Fira Code aesthetic) - Node labels: 12-14px, regular weight - Code snippets: Syntax-highlighted appearance 7. Icons (optional): - Use simple line icons for node types - ▶ Play for Start | ■ Stop for End - ⟳ Loop | ◇ Decision | { } Function Requirements: 1) Developer documentation ready 2) High readability on dark background 3) Consistent visual hierarchy 4) Export-friendly (PNG/SVG)",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_ujqtcb/afts/img/MpXXS6XTx8IAAAAAgEAAAAgADvN3AQFr/fmt.avif",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "300008",
+              "title": "基于BERT的多标签文本分类器训练流程图，科研风格",
+              "prompt": "**Technical Content to Visualize:** \"{slot name='内容' default='基于 BERT 训练多标签文本分类器的训练流程'}\"，文字用\"{slot name='文字' default='中文'}\" You are an expert scientific illustrator for top-tier academic journals (IEEE TPAMI, Nature Machine Intelligence). Create a high-quality, publication-ready **Algorithmic Flowchart / Methodology Diagram** based on the logic description provided below. **1. Visual Style & Aesthetic (Strictly Follow):** * Style: Flat 2D vector art style, minimalist, rigorous, and academic. High readability. No gradient shadows, no hand-drawn sketches. * Color Palette (Morandi & Semantic Coding): Use a consistent semantic color scheme to distinguish node functions: - Start/End Nodes: Soft Sage Green (#C6DBDA) - indicates initialization or final output. - Process/Operation Nodes: Light Periwinkle Blue (#D0E0F0) - main algorithmic steps. - Decision/Condition Nodes: Soft Apricot/Salmon (#FAD7C5) - for 'If/Else' or threshold judgments. - Data/Input Nodes: Pale Cool Gray (#E8E8E8) - for datasets or intermediate variables. - Background: Pure White (#FFFFFF). **2. Node & Shape Specifications (Crucial):** * Start/End: Use Capsule (rounded rectangle) shapes. * Process: Use Sharp Rectangles with thin borders. * Decision: Use Diamond (Rhombus) shapes strictly for branching logic. * Connectors: Lines must be thin, black, and strictly Orthogonal (Manhattan layout) with 90-degree turns. No curved or messy spaghetti lines. Arrowheads should be small and triangular. **3. Layout & Composition:** * Flow Direction: Vertical flow (Top to Bottom) OR Horizontal flow (Left to Right) as logical for the process. [Optional: Specify 'Top-to-Bottom' explicitly if preferred] * Grid Alignment: All nodes must be perfectly aligned to a central grid. * Grouping: If there are sub-modules, enclose them in a dashed-line rectangular container with a faint background tint. **4. Rendering Requirements:** * Ensure text placeholders appear as clean, block-like abstract lines or legible gibberish (simulating LaTeX font). * High contrast between the shapes and the background. * The overall look should resemble a vector diagram exported from Visio or Draw.io but with a professional design polish.",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_ujqtcb/afts/img/hEsKQoapkQ0AAAAAgEAAAAgADvN3AQFr/fmt.webp",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "圣诞",
+          "name": "圣诞",
+          "prompts": [
+            {
+              "id": "1100003",
+              "title": "🎄和圣诞树合影",
+              "prompt": "圣诞节到了，用我上传的照片，改写成卡通漫画风格。让人物表情开心俏皮一些，并加下面的元素：\n1. 给人物带上非常可爱的圣诞帽\n2. 环境装点为浓厚的圣诞氛围，有圣诞树和各种圣诞装饰元素\n整体人物头像、背景、装饰元素之间能保持和谐。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/pio9RaCpza0AAAAAgHAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "漫画长图",
+          "name": "漫画长图",
+          "prompts": [
+            {
+              "id": "1000001",
+              "title": "积分排名\t称号\nTOP 1\t永动机式分享达人\nTOP 2-4\t首席技术解释官\nT",
+              "prompt": "{slot name=\"内容\" default=\"积分排名\t称号\nTOP 1\t永动机式分享达人\nTOP 2-4\t首席技术解释官\nTOP 5-10\t人形知识压缩包\"}\n\n基于以上内容做一张技术分享奖励的示意图，手绘风格，加入一下技术元素。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/Nq55TY-quiMAAAAAgHAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "800001",
+              "title": "生成一张 \"甄嬛\" 的角色关系图，人物用手绘图，宽高比1:1",
+              "prompt": "生成一张 \"甄嬛\" 的角色关系图，人物用手绘图，宽高比1:1",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/infographicservice/afts/file/MXSkRLthuU4AAAAAgHAAAAgAevFJAQFr",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "700018",
+              "title": "AI 大模型课堂",
+              "prompt": "生成一个 chiikawa 动画场景，乌萨奇在讲台上讲课，讲课内容是AI大模型，黑板上有知识板书，小八在下面认真的听讲，吉伊则在偷偷玩 switch。（不需要标题文本）",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/bDTSQYpfofMAAAAAgGAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "文章解读",
+          "name": "文章解读",
+          "prompts": [
+            {
+              "id": "900001",
+              "title": "请在黑板上用彩色粉笔将下面内容画出来，要求用nano banana pro模型，",
+              "prompt": "请在黑板上用彩色粉笔将下面内容画出来，不要丢失关键细节。文章核心内容提炼：\n\n{slot name=\"文字内容\" default=\"1. 组织活力调研的价值认知\n● 从最初的不重视到认真参与，认识到组织活力调研对团队管理的重要性\n● 通过三年参与，见证了团队在变动中依然保持凝聚力\n2. 沟通传递的关键洞察\n● 发现沟通不是单向传播，而是双向交流\n● 沟通内容必须是团队成员真正感兴趣的\n● 实施了\"话题终结者\"交流活动，讨论真实关切的问题\n3. 身心健康的管理哲学\n● 推行\"周三无加班日\"但强调要透过现象看本质\n● 认识到\"心累才是真正的疲惫\"，根源在于生产关系和组织协作\n● 解决了部门冲突和重复劳动问题\n4. 领导力的核心要素\n● 相信自己：领导者首先要信任自己\n● 找到根因：花时间分析问题的根本原因\n● 借助帮手：充分利用HR和主管的支持\n二、BD leader-翼理分享的核心观点\n1. 对待报告的务实态度\n● 将组织活力调研比作\"体检\"，目的是为了更健康持久\n● 强调\"真实远比完美重要\"\n2. 问题分析的深度思考\n● 区分\"问题\"和\"现象\"，需要深入分析本质\n● 管理动作要有明确的目的和意义\n3. 团队管理的实践智慧\n● 通过区域拆分和竞聘机制解决BD晋升通道问题\n● 建立透明信任的团队文化\n● 管理需要循序渐进，细水长流\n三、产品leader-圣麟分享的核心观点\n1. 系统化分析报告\n● 制作六维雷达图进行全方位分析\n● 从整体到局部，找出关键改进点\n2. 解决协同复杂度\n● 针对支付宝高协同复杂度的特点\n● 建立信息共享网络和紧密监控模式\n● 对新同学实施\"护航\"机制\n整体启示\n共同的管理智慧：\n1. 信任是基础：领导者要信任自己，团队要信任领导者\n2. 真实最重要：追求真实的反馈而非完美的分数\n3. 系统化思考：透过现象看本质，找到根本原因\n4. 持续改进：管理是动态过程，需要循序渐进\n5. 借助专业力量：HR等专业角色提供重要支持\n行动建议：\n● 建立双向沟通机制\n● 关注团队成员的真实需求\n● 系统分析组织问题\n● 实施有针对性的改进措施\n● 保持耐心和持续投入\n这篇文章的核心价值在于提供了不同领域领导者面对组织活力挑战时的真实思考和实践经验，强调了领导者自我认知、团队信任建设和系统性问题解决的重要性。\"}",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/fdg-To-H628AAAAAgHAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "700009",
+              "title": "2025 年在 GitHub 全域贡献度报告",
+              "prompt": "给这段文字配一张信息图，让文字的信息更容易被理解，图片中需要增加一些 {slot name=\"装饰\" default=\"GitHub 开源相关\"}的装饰元素，使用{slot name=\"风格\" default=\"手绘\"}风格。\n{slot name=\"信息内容\" default=\"本次报告的贡献度来自于开发者 2025 年在 GitHub 全域上的 OpenRank 值，段位根据 OpenRank 排名，按照 1%, 3%, 5%, 8%, 12%, 50% 的比例划分为六个档位：最强王者，永恒钻石，尊贵铂金，荣耀黄金，秩序白银，倔强青铜。\"}",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/infographicservice/afts/file/YjiJSJ8rdXoAAAAAgHAAAAgAevFJAQFr",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "500008",
+              "title": "内容：Antv infographic ",
+              "prompt": "内容：{slot name=\"内容\" default=\"Antv infographic 结合 AntV 的可视化和 AI 文本信息理解和处理能力，提供一套技术方案可以将文字处理成美观、易懂、可编辑信息图。特性：- 模版丰富：~200 个信息图模版，包含时序、比较类、原因分析、流程、层次等。 - 样式风格：支持多种色板主题，手绘、纹理、深色主题等，且支持 AI 自动配色； - 编辑能力：提供二次编辑能力 - 接入：支持 SDK接入、API接入、开源接入等多种接入方式\"}。请根据所提供的素材，按照以下指南创作一幅卡通风格的信息图：\n\n- 采用手绘风格，横向布局（16:9 宽高比）。\n\n- 添加少量简单的卡通元素或图标，以增强视觉趣味性和记忆度。\n\n- 添加适量的绘制插图。\n\n- 所有图像和文字必须严格遵循手绘风格；避免使用写实风格的视觉元素。\n\n- 保持信息简洁，突出关键词和核心概念。使用充足的留白来清晰地强调重点。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/O3zfQIhmXmIAAAAAgGAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "200010",
+              "title": "Antv infographic 发布",
+              "prompt": "将内容转换为在白板上讲解的图像。使用图表、箭头、方框和标题来视觉化地解释核心思想。同时使用颜色。内容：“{slot name=\"内容\" default=\"Antv infographic 结合 AntV 的可视化和 AI 文本信息理解和处理能力，提供一套技术方案可以将文字处理成美观、易懂、可编辑信息图。特性：- 模版丰富：~200 个信息图模版，包含时序类、比较类、原因分析类、流程类、结构层次类等。 - 样式风格：支持多种色板主题，手绘、纹理、深色主题等，并且支持 AI 自动配色； - 编辑能力：提供二次编辑能力 - 接入：支持 SDK接入、API接入、开源接入等多种接入方式。\"}” 。比例：16:9",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_ujqtcb/afts/img/zZFwQ6iWjq8AAAAAgGAAAAgADvN3AQFr/fmt.avif",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "100007",
+              "title": "Gemini 3.0 发布，程序员何去何从？",
+              "prompt": "以黑板风格、手写体的外观总结内容，并像老师写的一样，用图表和易于理解的表达方式进行分解，同时使用颜色。内容：“{slot name=\"内容\" default=\"Gemini 3.0 发布，程序员何去何从？ 1. Gemini 3.0 技术突破：增强逻辑推理、生成式UI、理解抽象风格。 2. Antigravity 平台：重塑开发流程，从“写代码”转向“指挥任务”。 3. 程序员的新机遇：核心能力转向代码审查、任务拆解与架构思维。\"}”。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_ujqtcb/afts/img/PqIcSIdz7ZAAAAAAgGAAAAgADvN3AQFr/fmt.avif",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "对比图",
+          "name": "对比图",
+          "prompts": [
+            {
+              "id": "400001",
+              "title": "ChatGPT 5.1和 Gemini 3 对比",
+              "prompt": "将 {slot name=\"对比内容\" default=\" ChatGPT 5.1和 Gemini 3 之间的比较 \"}制作成信息图，{slot name=\"风格\" default=\"现代平面插画\"}风格",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_ujqtcb/afts/img/TqmORZrV9jMAAAAAgGAAAAgADvN3AQFr/fmt.avif",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "700015",
+              "title": "对比一下 Vue2 和 Vue3 技术上的差异点",
+              "prompt": "对比一下 {slot name=\"对比内容\" default=\" Vue2 和 Vue3 技术上的差异点 \"}，并绘制成一个对比信息图，使用{slot name=\"风格\" default=\"比较活泼\"}的风格。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/luonTYc9-5MAAAAAgGAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "700005",
+              "title": "类比神经网络",
+              "prompt": "{slot name=\"主题\" default=\"类比神经网络与邮政系统的信息流动过程，帮助理解神经网络的运作逻辑\"}。Analogy-based learning involves identifying shared deep structure between two superficially different examples. Using the relevant parts of this course storyboard, generate a side-by-side diagram explaining X using the analogy of Y. Ensure each element of X maps clearly to its counterpart in Y. Maintain consistent colour coding and aligned spatial structure to emphasise the shared deep principle. Never use the work “analogy” in the image.",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/8_2gQ4m_hk4AAAAAgGAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "状态图",
+          "name": "状态图",
+          "prompts": [
+            {
+              "id": "700022",
+              "title": "生成商品订单状态图",
+              "prompt": "内容：生成{slot name=\"内容\" default=\"商品订单\"}状态图\nYou are an expert technical illustrator for high-impact academic journals (Nature, Science Robotics). Create a high-quality, publication-ready **UML State Machine Diagram** based on the technical description provided below. ### 1. Visual Style & Aesthetic (Strictly Follow): * **Style:** Professional 2D vector infographic. Flat design, no 3D effects, no drop shadows. Clean, minimalist, and mathematically rigorous. * **Color Palette (Semantic State Coding):** * **Initial/Final States (Start/End):** **Deep Charcoal (#2C3E50)**. * **Stable/Idle States (e.g., Standby, Ready):** **Soft Sky Blue (#E1F5FE)**. * **Active Processing States (e.g., Computing, Generating):** **Muted Amber (#FFF8E1)** - Denoting activity. * **Error/Exception States (e.g., Timeout, Failed):** **Soft Rose (#FFEBEE)** - Denoting warning. * **Success/Output States (e.g., Completed):** **Pale Mint (#E8F5E9)**. * **Background:** **Pure White (#FFFFFF)**. * **Typography:** Simulate a clean sans-serif font (like Helvetica or Arial). ### 2. Diagram Specifications (Crucial): * **State Representation:** Use **Rounded Rectangles** for states. Each box should contain: 1. **State Name** (Bold, Upper Case). 2. **Internal Actions** (e.g., `entry / initialize`, `do / processing`, `exit / cleanup`). * **Special Symbols:** * **Initial State:** A solid black circle. * **Final State:** A bullseye (a solid black circle inside another circle). * **Choice Pseudo-state:** A diamond shape for conditional branching. * **Transitions & Connectors:** * Lines must be **Orthogonal** (strictly vertical/horizontal) with clean 90-degree bends. * **Arrows:** Solid lines with an open arrowhead pointing to the next state. * **Guards & Events:** Label transitions with clear text (e.g., `[valid_prompt]`, `trigger_render()`, `on_error`). ### 3. Layout & Composition: * **Flow Direction:** Primary flow should be **Top-to-Bottom** or **Left-to-Right**. * **Logic Structure:** * Start from `INITIAL` -> `STANDBY` (Idle). * Branching at `PROMPT_VALIDATION` (Choice Diamond). * Main loop: `RESOURCE_ALLOCATION` -> `LATENT_PROCESSING` -> `IMAGE_SYNTHESIS`. * Error loops: Any state can transition to an `ERROR_HANDLING` state if a failure occurs. * **Spacing:** High whitespace. No overlapping lines. Ensure the path from \\\"Input\\\" to \\\"Final Export\\\" is visually prominent. ### 4. Content & Rendering Requirements: * **Key State Names to Include:** `IDLE_WAITING`, `PARSING_CONFIG`, `NANO_CORE_LOADING`, `DENOISING_ITERATION`, `POST_PROCESSING`, `FINAL_EXPORT`. * **Refinement:** The output must look like a professional vector export from tools like Visual Paradigm or Mermaid.js, but with the aesthetic polish of a high-end research paper figure.",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/ngg4Ro-3YmYAAAAAgEAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "甘特图",
+          "name": "甘特图",
+          "prompts": [
+            {
+              "id": "700021",
+              "title": "开发一款 Albase 的陪伴型 APP，画个甘特图",
+              "prompt": "内容：{slot name=\"内容\" default=\"准备开发一款 Albase 的陪伴型 APP，主要的功能是陪伴孩子闲聊，生成故事，生成教育卡片等。\"}生成项目进度甘特图\nYou are an expert information designer specialized in high-end project management visualizations. Create a sophisticated, professional **Gantt Chart** based on the technical description provided below.**. ### 1. Visual Style & Aesthetic (Morandi Pastel): * **Overall Style:** Minimalist, elegant, and modern. Use a low-saturation, muted color scheme that feels balanced and calm. * **Color Palette (Muted & Desaturated):** * **Background:** Off-white or very light cream (**#F5F5F4**). * **Phase 1 Bars:** Muted Dusty Rose / Terracotta (**#B8928A**). * **Phase 2 Bars:** Sage Green / Olive Grey (**#98A08D**). * **Phase 3 Bars:** Steel Blue / Slate Grey (**#8A9AAB**). * **Phase 4 Bars:** Warm Sand / Ochre (**#C2B092**). * **Lines & Text:** Use **Deep Charcoal (#333333)** instead of pure black for a softer, more premium look. ### 2. Diagram Specifications (Gantt Elements): * **Axes & Grid:** * **X-Axis (Timeline):** Top-aligned. Use thin, light grey lines (**#E0E0E0**) for the vertical grid. * **Y-Axis (Tasks):** Left-aligned task labels with generous line spacing. * **Task Bars:** * **Design:** Clean rectangular bars with slightly rounded corners (2px radius) for a modern feel. * **Fill:** Solid Morandi colors from the palette above, with a very subtle, thin border in a slightly darker shade of the same hue. * **Milestones:** * Represent key milestones using **Soft Gold or Muted Bronze diamonds (♦)**. * **Dependency Arrows:** * Use smooth, thin, curved or elbowed lines in **Light Slate Grey** to connect tasks, ensuring they are visible but not distracting. ### 3. Layout & Composition: * **Flow:** Time flows **Left to Right**. Hierarchy flows **Top to Bottom**. * **Grouping:** Categorize the Nano Banana Pro development into clear sections: 1. **System Architecture & Design** (Rose) 2. **Core Module Development** (Sage) 3. **AI Model Training & Optimization** (Slate) 4. **Quality Assurance & Deployment** (Sand) * **Status Line:** Include a vertical dashed line in **Muted Red (#A67E7E)** to represent the \\\"Today\\\" marker. ### 4. Rendering Requirements: * **Typography:** Use clean, professional sans-serif fonts (simulating Helvetica or Optima). Text should be crisp and highly legible. * **Finish:** The final output should look like a high-end presentation slide or a feature image from a premium tech consultancy report. * **Clarity:** Ensure high contrast between the muted bar colors and the off-white background for accessibility. ### 5. Content Context: * Project: Nano Banana Pro Lifecycle. * The diagram should reflect a complex but organized timeline spanning approximately 6-12 months.",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/gjR3QolEg-QAAAAAgFAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "ppt",
+          "name": "PPT",
+          "prompts": [
+            {
+              "id": "700013",
+              "title": "生成 “中国 24 节气” 的 PPT。 简洁明快的扁平化设计，目标群体为幼儿园",
+              "prompt": "生成 “{slot name=\"主题\" default=\"中国 24 节气\"}” 的 PPT。 目标群体为幼儿园小朋友，要求内容上简单易懂一些，介绍起源、用途、以及对中国传统文化的倡导，采用简洁明快的扁平化设计风格，\n",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/infographicservice/afts/file/GQwASLept7wAAAAAgGAAAAgAevFJAQFr",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "200023",
+              "title": "平面设计师设计的紧凑布局 PPT",
+              "prompt": "请帮我生成 ppt 单页截图，我会直接插入到 ppt 里，你需要用平面设计专家的角度，遵循最佳的平面设计原理。采用美观的图标以及【紧凑】的布局，当前需要生成的页面内容是：PPT 标题为“{slot name=\"PPT 标题\" default=\"PPT 标题\"}”，内容为“{slot name=\"PPT 内容\" default=\"PPT 内容\"}”。要求：直接生成 ppt 单页截图，边缘不要有多余的边框或者是白边， 2k 分辨率 16:9 比例",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_ujqtcb/afts/img/Y8_uQL9qAjEAAAAAU5AAAAgADvN3AQFr/fmt.webp",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "200022",
+              "title": "苹果发布会 Bento Grid风格 PPT",
+              "prompt": "做 PPT，浅色的苹果发布会 PPT 的 Bento Grid风格。内容：“{slot name=\"内容\" default=\"Antv infographic 结合 AntV 的可视化和 AI 文本信息理解和处理能力，提供一套技术方案可以将文字处理成美观、易懂、可编辑信息图。特性：- 模版丰富：~200 个信息图模版，包含时序、比较类、原因分析、流程、层次等。 - 样式风格：支持多种色板主题，手绘、纹理、深色主题等，且支持 AI 自动配色； - 编辑能力：提供二次编辑能力 - 接入：支持 SDK接入、API接入、开源接入等多种接入方式\"}”",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_ujqtcb/afts/img/O3ItRLH2-yYAAAAAgGAAAAgADvN3AQFr/fmt.avif",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "200002",
+              "title": "Claude 4.5 发布",
+              "prompt": "帮我根据下面这个文章做一页专业的的中文PPT，文章内容：“{slot name=\"内容\" default=\"claude 4.5 发布介绍\"}”。PPT的具体风格应该为“Anthropic/Claude 风格”的“温暖学术人文主义”设计。背景：使用暖米色/奶油色 (# F3F0E9) 作为纯色底色，略微高级纸张质感。字体：标题使用优雅的衬线体（Serif），正文使用现代无衬线体（Sans-serif）。配色：主色调为赤陶红 (# D67052) 和芥末黄 (# F0B857)，搭配深海军蓝作为点缀。避免使用霓虹色或纯黑色。视觉元素：使用注重排版的网格布局，插图风格应为抽象的、有机的黑色手绘线条画，置于赤陶红纯色色块之上，你需要非常克制的使用插图和点缀类的插图元素，插图需要为内容服务。图表：扁平化、极简的图表，强调数据对比，去除多余边框。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_ujqtcb/afts/img/HUGRRpO-fdEAAAAAgGAAAAgADvN3AQFr/fmt.webp",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "200001",
+              "title": "Antv infographic 信息图可视化引擎",
+              "prompt": "你是一位专家级UI UX演示设计师，请生成高保真、未来科技感的16:9 PPT。请根据视觉平衡美学，自动在封面、网格布局或数据可视化中选择一种最完美的构图。**文字用中文**。**内容**：“{slot name=\"内容\" default=\"Antv infographic 结合 AntV 的可视化和 AI 文本信息理解和处理能力，提供一套技术方案可以将文字处理成美观、易懂、可编辑信息图。特性：- 模版丰富：~200 个信息图模版，包含时序、比较类、原因分析、流程、层次等。 - 样式风格：支持多种色板主题，手绘、纹理、深色主题等，且支持 AI 自动配色； - 编辑能力：提供二次编辑能力 - 接入：支持 SDK接入、API接入、开源接入等多种接入方式。\"}”。 **风格要求**：全局视觉语言方面，风格要无缝融合Apple Keynote的极简主义、现代SaaS产品设计和玻璃拟态风格。整体氛围需要高端、沉浸、洁净且有呼吸感。光照采用电影级体积光、柔和的光线追踪反射和环境光遮蔽。配色方案选择深邃的虚空黑或纯净的陶瓷白作为基底，并以流动的极光渐变色即霓虹紫、电光蓝、柔和珊瑚橙、青色作为背景和UI高光点缀。关于画面内容模块，请智能整合以下元素：排版引擎采用Bento便当盒网格系统，将内容组织在模块化的圆角矩形容器中。容器材质必须是带有模糊效果的磨砂玻璃，具有精致的白色边缘和柔和的投影，并强制保留巨大的内部留白，避免拥挤。插入礼物质感的3D物体，渲染独特的高端抽象3D制品作为视觉锚点。它们的外观应像实体的昂贵礼物或收藏品，材质为抛光金属、幻彩亚克力、透明玻璃或软硅胶，形状可能是3D可视化图表或3D信息图。字体与数据方面，使用干净的无衬线字体，建立高对比度。如果有图表，请使用发光的3D饼图、时间线或悬浮数字，图表应看起来像发光的霓虹灯玩具。构图逻辑参考： 请使用Bento网格布局，将3D图标放在小卡片中，文本放在大卡片中。 如果生成数据页，请使用分屏设计，左侧排版文字，右侧悬浮巨大的发光3D数据可视化图表。渲染质量要求：虚幻引擎5渲染，4k分辨率，超细节纹理，UI设计感，UX界面，Dribbble热门趋势，设计奖获奖作品。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_ujqtcb/afts/img/GYYLR4ZQSSEAAAAAgFAAAAgADvN3AQFr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "100009",
+              "title": "年轻人生育率走低原因分析",
+              "prompt": "生成 “{slot name=\"主题\" default=\"年轻人生育率走低原因\"}” 的 PPT。 简洁明快的扁平化设计。使用统一的黑色轮廓线绘制人物和图标，并局部点缀柔和的强调色。尽可能统一线条粗细，营造出现代感。强调圆润的形状和柔和的视觉感受。以图表为中心的构图（例如，维恩图、条形图、对话气泡），风格友好，适合学生和年轻人阅读的材料，或用于社交媒体。最大化留白，注重可见性和平衡的设计。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_ujqtcb/afts/img/bzmBTZOp8DUAAAAAgEAAAAgADvN3AQFr/fmt.avif",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "架构图",
+          "name": "架构图",
+          "prompts": [
+            {
+              "id": "700010",
+              "title": "Albase 的陪伴型 APP的分层架构图，手绘风格",
+              "prompt": "内容：{slot name=\"内容\" default=\"准备开发一款 Albase 的陪伴型 APP，主要的功能是陪伴孩子闲聊，生成故事，生成教育卡片等。\"}你是一个经验丰富的架构师，请你帮我基于上面的需求，生成分层技术架构图。**You are an expert hand‑drawn scientific illustrator and a seasoned systems architect for top‑tier computer vision and systems architecture conferences (e.g., CVPR, ICML, NeurIPS, IEEE TPAMI). Create a high‑quality, publication‑ready Hand‑Drawn Layered Architecture Diagram illustrating hierarchical design components as described below.**---###**Visual Style & Aesthetic (Strictly Follow):** 1. **Style:**  * Hand‑drawn / sketch style illustration — natural, organic, slightly imperfect lines.  \\n   * Visible pencil, ink or felt‑pen texture.  \\n   * No strict geometric precision; use gentle irregularity to mimic human drawing.  \\n   * No digital gradients or 3D effects — preserve a flat, paper‑based aesthetic.  \\n   * Emphasize clarity of structure with artistic warmth.\\n2. **Color Palette (柔和、温暖的自然色系):**  \\n   * Use a coordinated set of **warm, desaturated pastel tones**, e.g.  \\n     – Pale Gray‑Beige `#E6E0DA`  \\n     – Dusty Blue `#C8D7E6`  \\n     – Blush Pink `#F2C7BC`  \\n     – Cream Ivory `#FAF4E9`  \\n     – Sage Green `#D9E7D2`  \\n   * Adjacent layers must have visual contrast but remain harmonious.  \\n   * Outline & text color → Warm Charcoal `#3B3A36`  \\n   * Paper background(Off‑white Sketch Paper) →`#FFFCF8`  Fixed, clean, flat drawing paper backdrop ONLY*  \\n3. **Typography / Labeling:**  \\n   * Handwritten‑style or simple sans‑serif that harmonizes with the hand‑drawn look.  \\n   * Labels should appear lightly sketched or manually annotated (e.g., small arrows pointing to elements).  \\n   * Layer titles use placeholder text such as “Layer A”, “Module X”, or custom user‑defined names.\\n---\\n### **Layout:**\\n1. **Orientation:**  \\n   * **Vertical layered stack** (bottom → top), sketched as slightly irregular horizontal bands.  \\n   * Layers arranged along a central vertical axis, with gentle free‑form alignment (not rigid grid).  \\n2. **Inter‑layer connections:**  \\n   * Arrows hand‑drawn with visible pressure variation, direction upward (or as specified).  \\n   * Optional wavy dashed arrows for feedback or optional links.  \\n   * Avoid machine‑perfect lines; keep an organic look while remaining clear.\\n3. **Exploded / Inset Details:**  \\n   * Use loose dashed or dotted sketch outlines for zoom‑in boxes.  \\n   * Use lightly shaded background strokes for submodules.\\n4. **Composition:**  \\n   * Centered, visually balanced, with comfortable breathing space.  \\n   * White margins mimicking sketchbook or notebook layout.\\n---\\n### **Diagram Elements:**\\n1. **Layers:**  \\n   * Each layer drawn as a freehand rectangle (soft edges, slightly uneven).  \\n   * Light watercolor fill or colored pencil shading in the layer color.  \\n   * Sub‑components represented with smaller sketched boxes or icons inside.  \\n   * Each carries a clean, legible handwritten or printed label.\\n2. **Connectors:**  \\n   * Solid hand‑drawn arrows = main process/data flow.  \\n   * Dashed or wavy lines = control or feedback connections.  \\n   * Small hand‑drawn symbols (+, ×) indicate operations or merges.\\n3. **Data Representations (optional):**  \\n   * Use doodle‑style icons (small documents, cubes, or notes) to represent data artifacts between layers.\\n---\\n### **Composition Requirements:**\\n1. Maintain clear **hierarchy and readability** despite the freehand aesthetic.  \\n2. Use consistent pastel tonal harmony and ink line color.  \\n3. Labels short and readable (“Input Parser”, “Core Engine”, “Renderer”).  \\n4. Output must remain high‑quality and visually balanced — a professional yet humanized hand‑sketch suitable for publications or presentation slides.\\n---**Generate the layered architecture diagram strictly following all above style, layout, and composition rules, producing a coherent, warm, hand‑drawn‑style architecture illustration.**\n",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/hPQqRpD46BMAAAAAgGAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "400014",
+              "title": "生成 AWS 应用架构 ",
+              "prompt": "生成 AWS 架构图。Route 53 DNS 指向应用程序负载均衡器 (ALB)。ALB 将资源分发到位于两个可用区私有子网中的 EC2 实例自动扩展组。这些 EC2 实例连接到 Aurora Serverless RDS 集群。包含用于出站流量的 NAT 网关。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/3M4HSrJRSUQAAAAAgFAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "500002",
+              "title": "Web 应用程序的高级系统架构图",
+              "prompt": "制作一张\"{slot name='主题' default=' Web 应用程序的高级系统架构图'}\"。该图应使用图标来表示不同的组件，例如\"{slot name='组件' default='用户浏览器、负载均衡器、Web 服务器、数据库和第三方 API'}\"。它们之间的连接应显示数据流。风格应简洁、专业且易于理解，即使对于非技术受众也是如此，以展示清晰呈现复杂技术信息的能力。–ar \"{slot name='比例' default='16:9'}\"",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/XUlrQI17mOYAAAAAgEAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "500005",
+              "title": "介绍 transformer 架构",
+              "prompt": "做个架构信息图，{slot name=\"主题\" default=\"介绍 transformer 架构\"}，风格采用论文科研风",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/givKQZTnLi0AAAAAgFAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "500006",
+              "title": "内容：准备开发一款 Albase 的陪伴",
+              "prompt": "内容：{slot name=\"内容\" default=\"准备开发一款 Albase 的陪伴型 APP，主要的功能是陪伴孩子闲聊，生成故事，生成教育卡片等。\"}你是一个经验丰富的架构师，请你帮我基于上面的需求，生成分层技术架构图。**You are an expert scientific illustrator and a seasoned systems architect for top-tier computer vision and systems architecture conferences (e.g., CVPR, ICML, NeurIPS, IEEE TPAMI). Create a high-quality, publication-ready Layered Architecture Diagram illustrating hierarchical design components as described below** ### **Visual Style & Aesthetic (Strictly Follow):** 1. **Style:** * Flat 2D vector art — clean, minimalistic, professional.\\n   * No perspective, no drop shadows, no gradients, no 3D realism.\\n   * Emphasize clarity of structure and clear hierarchy between layers.\\n 2. **Color Palette (Morandi Pastel 系, 温和专业):**\\n* Each layer uses a **unique, harmonized pastel tone** automatically chosen from this set:\\n     – Pale Gray `#E6E6E6`\\n     – Light Periwinkle Blue `#D0E0F0`\\n     – Soft Peach `#FAD7C5`\\n     – Warm Ivory `#FDF6ED`\\n     – Misty Mint `#E3F1EA`\\n   * Ensure adjacent layers have sufficient visual contrast.\\n   * Highlight Lines & Labels → Muted Charcoal `#444444`\\n   * Background → White `#FFFFFF`\\n 3. **Typography:**\\n   * Sans-serif, medium-weight, high contrast with layer colors.\\n   * Each layer title uses a placeholder text (e.g., \\\"Layer A\\\", \\\"Module X\\\", or customized user input name).\\n ### **Layout:**\\n 1. **Orientation:**\\n   * **Vertical stack** of horizontal rectangular layers (bottom → top).\\n   * Layers equally spaced along a central vertical axis.\\n 2. **Inter-layer connections:**\\n   * Thin black arrows between layers (direction: upward or as specified).\\n   * Arrows use Manhattan (90°) routing for clean alignment.\\n   * Optional dashed connectors for indirect or feedback relations.\\n 3. **Exploded / Inset detail boxes:**\\n   * Use dashed outlines and small zoom-in bubbles to display submodules of any layer.\\n   * Keep all inset elements grid-aligned.\\n 4. **Composition:**\\n   * Center-aligned overall structure.\\n   * Symmetric margins, consistent spacing, no visual clutter.\\n ### **Diagram Elements:**\\n 1. **Layers:**\\n   * Each architectural layer is a rectangular panel with slightly rounded corners.\\n   * Inside the layer can be smaller rectangles representing sub-components.\\n   * Each layer carries a dynamic text label that adjusts per user scenario.\\n 2. **Connectors:**\\n   * Solid arrows = main data/process flow\\n   * Dashed lines = control or optional API links\\n   * Small math circles **+**, **×** mark operations or merges.\\n 3. **Data Representations (optional):**\\n   * Tensor cubes, small document icons, or abstract blocks may represent data artifacts exchanged between layers.\\n ### **Composition Requirements:**\\n 1. Maintain **grid-aligned, minimal, and visually balanced** design.\\n 2. Automatically assign colors from the pastel palette while ensuring consistent visual harmony.\\n 3. Text placeholders should be short and readable (e.g., \\\"Input Parser\\\", \\\"Core Engine\\\", \\\"Renderer\\\").\\n4. Output must be ready for publication — professional, uncluttered, and color-consistent.\\n **Generate the layered architecture diagram strictly following all style, layout, and composition rules above, with flexible, user-defined layer names.**",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/nG2QTLZ2DOMAAAAAgFAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "数据大屏",
+          "name": "数据大屏",
+          "prompts": [
+            {
+              "id": "700008",
+              "title": "请制作一份数据报告，总结“巴黎奥林匹克运动会”数据得一些分析报告，需要包括奖牌分",
+              "prompt": "请制作一份数据报告，总结“{slot name=\"主题\" default=\"巴黎奥林匹克运动会\"}”数据得一些分析报告，需要包括{slot name=\"内容\" default=\"奖牌分布、排名，运动员性别、国家等\"}数据，以{slot name=\"风格\" default=\"直观、手绘的风格\"}呈现。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/infographicservice/afts/file/WNJUSpn2T1YAAAAAgHAAAAgAevFJAQFr",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "200026",
+              "title": "洛杉矶数据大屏",
+              "prompt": "请制作一份数据驱动的信息图，总结“{slot name=\"地区\" default=\"洛杉矶\"}”及其人口的统计数据和关键信息。要求包含“{slot name=\"元素\" default=\"地图、气候数据、经济图表和热力图\"}”等内容，以直观方式呈现。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_ujqtcb/afts/img/0_MxS5oMIvwAAAAAgGAAAAgADvN3AQFr/fmt.avif",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "人物关系图",
+          "name": "人物关系图",
+          "prompts": [
+            {
+              "id": "700007",
+              "title": "生成一张 \"红楼梦\" 的主要任务角色关系图，使用中国古风风格",
+              "prompt": "生成一张 \"{slot name=\"主题\" default=\"红楼梦\"}\" 的主要人物角色关系图，使用中国古风风格",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/infographicservice/afts/file/CIl4Qr6BRGwAAAAAgHAAAAgAevFJAQFr",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "700006",
+              "title": "生成一张 \"疯狂动物城2\" 的角色关系图，人物用手绘图，宽高比1:1",
+              "prompt": "生成一张 \"{slot name=\"主题\" default=\"疯狂动物城2\"}\" 的角色关系图，人物用手绘图，宽高比1:1",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/infographicservice/afts/file/JmpIQ6pVa30AAAAAgGAAAAgAevFJAQFr",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "类图",
+          "name": "类图",
+          "prompts": [
+            {
+              "id": "700017",
+              "title": "一款 Albase 的陪伴型 APP的 类图",
+              "prompt": "内容：{slot name=\"内容\" default=\"准备开发一款 Albase 的陪伴型 APP，主要的功能是陪伴孩子闲聊，生成故事，生成教育卡片等\"}。帮我生成产品的 UML 类图。\nYou are an expert scientific illustrator for top-tier academic journals (IEEE TPAMI, Nature Machine Intelligence). Create a high-quality, publication-ready **UML Class Diagram** based on the logic description provided below. ### 1. Visual Style & Aesthetic (Strictly Follow):\\n* **Style:** Flat 2D vector art style, minimalist, rigorous, and academic. High readability. No gradient shadows, no hand-drawn sketches.\\n* **Color Palette (Morandi & Semantic Coding):** Use a consistent semantic color scheme to distinguish different modules.\\n    * **Core Engine Classes (e.g., NanoBananaEngine, ModelLoader):** **Light Periwinkle Blue (#D0E0F0)** - Representing the main logic.\\n    * **Interface/Input Classes (e.g., PromptParser, UserConfig):** **Soft Sage Green (#C6DBDA)** - Representing user interaction points.\\n    * **Data/Asset Classes (e.g., ImageBuffer, LatentSpace):** **Pale Cool Gray (#E8E8E8)** - Representing data structures.\\n    * **Utility/External Classes (e.g., GPURenderer, Exporter):** **Soft Peach (#FAD7C5)** - Representing helper or external libraries.\\n* **Class Box Fill:** The background of the class rectangles must match the specific color defined above.\\n* **Lines/Connectors:** **Dark Gray (#333333)** - For all relationship lines.\\n* **Background:** **Pure White (#FFFFFF)** - Diagram background.\\n### 2. Diagram Specifications (Crucial):\\n* **Class Representation:** Use standard **UML Class Boxes** divided into three horizontal sections:\\n    1.  **Top Section:** Class Name (Bold, Centered).\\n    2.  **Middle Section:** Attributes/Properties list.\\n    3.  **Bottom Section:** Methods/Operations list.\\n* **Relationships & Connectors:** Lines must be **Orthogonal** (straight horizontal and vertical lines with 90-degree turns), avoiding messy curves.\\n    * **Inheritance:** Solid line with a **closed, empty triangular arrowhead** pointing to the parent.\\n    * **Composition:** Solid line with a **filled diamond** at the container end.\\n    * **Association:** Simple solid line.\\n* **Multiplicity:** Indicate relationships with small text labels near the line ends (e.g., `1`, `0..*`).\\n### 3. Layout & Composition:\\n* **Structure:** Use a **Hierarchical or Centralized Layout**. Place the primary `NanoBananaPro` core class in the center or top-center.\\n* **Arrangement:** Surrounding classes (Interfaces, Utilities, Data) should be arranged logically around the core, connected by clear, non-overlapping lines.\\n* **Spacing:** Ensure the diagram is clean, well-spaced (high whitespace), and follows standard UML conventions. Avoid \\\"spaghetti code\\\" visuals.\\n### 4. Content & Rendering Requirements:\\n* **Text Simulation:** Text inside the boxes (Class names, methods) should appear as clean, block-like abstract lines or legible gibberish (simulating LaTeX font like Computer Modern).\\n* **Specific Keywords:** If text is generated, favor terms like `Render`, `Generate`, `Pipeline`, `Node`, `Config`.\\n* **Refinement:** The overall look should resemble a vector diagram exported from a professional UML tool like Enterprise Architect or Lucidchart, but with a refined design polish suitable for a research paper.",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/5G_GQK14xJMAAAAAgFAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "时序图",
+          "name": "时序图",
+          "prompts": [
+            {
+              "id": "700003",
+              "title": "OAuth2.0 授权流程时序图，极简风格",
+              "prompt": "内容：{slot name=\"内容\" default=\"oauth2.0 授权流程 时序图\"}\nYou are an expert scientific illustrator for top-tier academic journals (IEEE TPAMI, Nature Machine Intelligence). Create a high-quality, publication-ready **UML Sequence Diagram / Interaction Flow** based on the interaction description provided below. ### 1. Visual Style & Aesthetic (Strictly Follow):\\n* **Style:** High-contrast Black and White (Monochrome) vector art style, minimalist, rigorous, and academic. Focus on clarity, lines, and shapes. **Strictly no grayscale or color tints.**\\n* **Color Palette (Monochrome & Semantic Coding):**\\n* **Lifeline/Actor & Background:** **Pure White (#FFFFFF)** - All background and non-active areas.\\n* **Lines, Text, Borders, Activation Boxes:** **Pure Black (#000000)** - Used for all outlines, dashed lines, text, and active areas.\\n* **Activation Boxes Fill:** **Pure White (#FFFFFF)** - The boxes themselves should be white-filled with a black outline to maintain high contrast with the black lifeline.\\n* **Alternative Activation Style (Optional):** If a filled activation is needed, use a **100% Black (#000000) Fill** with a thinner **White (#FFFFFF) Outline** for contrast against the Black Lifeline line, but **maintain high readability.** (Default preference: White filled box with black outline).\\n### 2. Diagram Specifications (Crucial):\\n* **Lifeline Representation:** Use **Named Rectangles (Black Outline, White Fill)** at the top with a **Vertical Black Dashed Line** extending downwards for the lifeline.\\n* **Activation Boxes:** Use **Sharp, Narrow Rectangles (Black Outline, White Fill)** placed over the lifeline to denote when a component is actively performing an operation. **The activation box must use the exact same style regardless of the component.**\\n* **Messages:** Lines must be thin and **Pure Black (#000000)**, strictly **Horizontal**.\\n* **Synchronous Call:** Solid black line with a **filled triangular arrowhead**.\\n* **Return/Response:** Dashed black line with an **open triangular arrowhead**.\\n* **Flow Control:** Use **Rectangular Frames (Black Outline, White Fill)** with labels (e.g., `alt`, `opt`, `loop`) to indicate conditional logic or repetition.\\n### 3. Layout & Composition:\\n* **Flow Direction:** Time flow must be strictly **Top to Bottom**.\\n* **Lifeline Ordering:** Arrange lifelines logically from the initiating actor on the left to the final service on the right (e.g., User -> Controller -> Service -> Database).\\n* **Composition:** Ensure the diagram is clean, well-spaced, and follows standard UML conventions for Sequence Diagrams.\\n### 4. Rendering Requirements:\\n* Ensure text placeholders appear as clean, block-like abstract lines or legible gibberish (simulating LaTeX font).\\n* High contrast between the diagram elements and the background is mandatory.\\n* The overall look should resemble a vector diagram exported for black-and-white print in a scientific publication.",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/bzA-TaT4A2EAAAAAgDAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "700001",
+              "title": "OAuth 2.0 授权流程时序图",
+              "prompt": "内容：{slot name=\"内容\" default=\"oauth 2.0 授权流程时序图\"} You are an expert scientific illustrator for top-tier academic journals (IEEE TPAMI, Nature Machine Intelligence). Create a high-quality, publication-ready **UML Sequence Diagram / Interaction Flow** based on the interaction description provided below. ### 1. Visual Style & Aesthetic (Strictly Follow):* **Style:** Flat 2D vector art style, minimalist, rigorous, and academic. High readability. No gradient shadows, no hand-drawn sketches.\\n* **Color Palette (Morandi & Semantic Coding):** Use a consistent semantic color scheme. **Crucially, the Lifeline and its corresponding Activation Boxes must share the same color.**\\n * **Lifeline/Actor 1 (e.g., Initiator/Client):** **Soft Sage Green (#C6DBDA)** - for the user or initiating component.\\n * **Lifeline/Actor 2 (e.g., Controller/Main Logic):** **Light Periwinkle Blue (#D0E0F0)** - for the primary processing component.\\n * **Lifeline/Actor 3 (e.g., Service/Database):** **Pale Cool Gray (#E8E8E8)** - for backend services or data layer.\\n * **Lifeline/Actor 4 (e.g., External System/Queue):** **Soft Peach (#FAD7C5)** - for any fourth, separate system component.\\n* **Activation Boxes:** Must **Match the color of their respective Lifelines** (e.g., Activation Boxes on Lifeline 1 use #C6DBDA).\\n * **Messages (Synchronous Call):** **Black** - for standard requests/calls (The line itself).\\n * **Messages (Return/Response):** **Dark Gray or Black** - for return values/responses (The line itself).\\n * **Background:** **Pure White (#FFFFFF)** - Diagram background.\\n### 2. Diagram Specifications (Crucial):\\n* **Lifeline Representation:** Use **Named Rectangles** at the top with a **Vertical Dashed Line** extending downwards. The rectangle and the activation box colors must match.\\n* **Activation Boxes:** Use **Sharp, Narrow Rectangles** placed over the lifeline.\\n* **Messages:** Lines must be thin, black, and strictly **Horizontal**.\\n * **Synchronous Call:** Solid line with a **filled triangular arrowhead**. The line uses the defined synchronous call color.\\n * **Return/Response:** Dashed line with an **open triangular arrowhead**. The line uses Black.\\n* **Flow Control:** Use **Rectangular Frames** with labels (e.g., `alt`, `opt`, `loop`) to indicate conditional logic or repetition.\\n### 3. Layout & Composition:* **Flow Direction:** Time flow must be strictly **Top to Bottom**.\\n* **Lifeline Ordering:** Arrange lifelines logically from the initiating actor on the left to the final service on the right (e.g., User -> Controller -> Service -> Database).\\n* **Composition:** Ensure the diagram is clean, well-spaced, and follows standard UML conventions for Sequence Diagrams.\\n### 4. Rendering Requirements:* Ensure text placeholders appear as clean, block-like abstract lines or legible gibberish (simulating LaTeX font).\\n* High contrast between the diagram elements and the background.\\n* The overall look should resemble a vector diagram exported from a professional UML tool like PlantUML or Mermaid, but with a refined design polish.",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/k_pQT6qltRYAAAAAgFAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "",
+          "name": "",
+          "prompts": [
+            {
+              "id": "500001",
+              "title": "电动汽车与燃油汽车对比",
+              "prompt": "电动汽车与燃油汽车的视觉对比图（“对比”信息图）。该图表应有两列，通过图标和简短文字，在燃料成本、环境影响、维护和性能等方面进行比较。设计应简洁、现代，一目了然，展示了以视觉方式组织和呈现对比数据的能力。–ar 16:9",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/Bc7aSq8V750AAAAAgGAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "400013",
+              "title": "Gemini 3.0 Pro发布，将事实",
+              "prompt": "Gemini 3.0 Pro发布，将事实（发布日期、主要功能、性能、与先前版本相比的改进、可用性和主要应用场景）整合到一个简洁现代的信息图中，标题清晰明了，例如“Gemini 3.0 Pro – 发布概览”，文字简短易读（避免长段落），使用简单的图标，并分为3-6个部分或面板，以视觉方式突出要点；保持设计专业且平衡，确保所有文字清晰易读，并避免添加任何搜索结果不支持的细节。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/1HixQLBMNcwAAAAAgGAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "招聘海报",
+          "name": "招聘海报",
+          "prompts": [
+            {
+              "id": "200025",
+              "title": "孟菲斯风格招聘海报",
+              "prompt": "比例：9:16，做一个孟菲斯风格的招聘海报。内容：“{slot name=\"内容\" default=\"招聘内容\"}”。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_ujqtcb/afts/img/nPRYS5UPq_YAAAAAgGAAAAgADvN3AQFr/fmt.webp",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "200020",
+              "title": "手绘风格的招聘海报",
+              "prompt": "比例：9: 16，做一个手绘风格的招聘海报。内容：“{slot name=\"内容\" default=\"我们是 蚂蚁集团 · 平台体验技术部，负责构建蚂蚁 AI 底盘各核心平台，持续打造丰富的平台产品和AI 创新产品。对外的一些技术创新产品包括：可视化引擎 AntV，全球领先的开源数据可视化生态（G2 / G6 / X6 / L7），让用户‘看见’数据背后的智能洞察。Web 互动图形引擎 Galacean，高性能 Web 图形引擎，支撑春节集五福、庄园、公益互动等沉浸式交互体验。智能研发体系 WeaveFox ，覆盖AICoding全周期，包括 UI 理解、多模态生码、智能应用制作，从生成到工程部署，从评测体系到 AI 质检体系，全面重塑前端生产力。还有百宝箱-一站式超级智能体平台，百灵 AI 大模型核心基建等面向前沿挑战的技术产品。为蚂蚁提供统一/可复用/可扩展的 ‘AI + 体验 + 工程’ 全链路平台能力。团队氛围开放包容、鼓励创新，全面拥抱‘AI 全栈’，通过‘AI 全栈技术学院’等机制，持续推动人才成长与能力沉淀。现在开放招聘 AI全栈工程师/前端专家，加入我们，共同构建未来的 AI  基础设施，打造优秀的AI产品体验。请发邮件到 gegenhasi.gghs@antgroup.com\"}”",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_ujqtcb/afts/img/UbqHTJMFlkcAAAAAgGAAAAgADvN3AQFr/fmt.avif",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "information_organization",
+      "name": "Information Organization",
+      "description": "Information Organization related prompts",
+      "tags": [
+        {
+          "id": "知识卡片",
+          "name": "知识卡片",
+          "prompts": [
+            {
+              "id": "800004",
+              "title": "绘制一个关于黑洞的结构示意图，包括事件视界、奇点等",
+              "prompt": "绘制一个关于黑洞的结构示意图，包括事件视界、奇点等",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/CJ59SL9A6p8AAAAAgGAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "800005",
+              "title": "绘制一张介绍量子理论及量子纠缠的科普信息图",
+              "prompt": "绘制一张介绍量子理论及量子纠缠的科普信息图",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/U8rHQp0-X-cAAAAAgGAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "800007",
+              "title": "绘制一张介绍狭义相对论的信息图",
+              "prompt": "绘制一张介绍狭义相对论的信息图",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/doraemon_plugin/afts/img/DxJ_SLtlnRIAAAAAgGAAAAgAeur1AQBr/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data_analysis",
+      "name": "Data Analysis",
+      "description": "Data Analysis related prompts",
+      "tags": [
+        {
+          "id": "占比",
+          "name": "占比",
+          "prompts": [
+            {
+              "id": "600004",
+              "title": "2025 年诺贝尔奖获奖者国籍分布",
+              "prompt": "2025 年诺贝尔奖获奖者国籍分布",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/infographicservice/afts/file/XnvETIOeggoAAAAARQAAAAgAevFJAQFr",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "趋势",
+          "name": "趋势",
+          "prompts": [
+            {
+              "id": "600003",
+              "title": "人民币与美元汇率变化2000-2025 年",
+              "prompt": "2000-2025 年人民币与美元汇率变化",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/infographicservice/afts/file/WvGET5tGAgsAAAAAReAAAAgAevFJAQFr",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "500011",
+              "title": "2015-2025 年 Stack Overflow 上 8 种主流编程语言",
+              "prompt": "2015-2025 年 Stack Overflow 上 8 种主流编程语言",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_qa8qxu/afts/img/A*23BmTIScx_UAAAAAROAAAAgAemJ7AQ/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "对比",
+          "name": "对比",
+          "prompts": [
+            {
+              "id": "600002",
+              "title": "苹果公司 (AAPL) 股价 vs. 特斯拉公司 (TSLA) 股价 ",
+              "prompt": "苹果公司 (AAPL) 股价 vs. 特斯拉公司 (TSLA) 股价 (2010-2025)",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/infographicservice/afts/file/Fh0rSZ0ZVqAAAAAASSAAAAgAevFJAQFr",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marketing_activities",
+      "name": "Marketing Activities",
+      "description": "Marketing Activities related prompts",
+      "tags": [
+        {
+          "id": "知识卡片",
+          "name": "知识卡片",
+          "prompts": [
+            {
+              "id": "200009",
+              "title": "3 分钟肩部拉伸训练",
+              "prompt": "请创建一个关于“{slot name=\"内容\" default=\"3 分钟肩部拉伸训练\"}”的插画风格图表。要求“{slot name=\"要求\" default=\"使用最少的插图，并以一位女性模特为主角\"}”。比例为 3:4",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_ujqtcb/afts/img/0ncESrf4S-8AAAAAgGAAAAgADvN3AQFr/fmt.avif",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "200014",
+              "title": "机场登机学习卡片",
+              "prompt": "生成“{slot name=\"场景\" default=\"机场登机\"}”场景的英语学习卡片信息图，含情景对话、常用语及单词音标与释义。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_ujqtcb/afts/img/NO5JTaDleaIAAAAAgGAAAAgADvN3AQFr/fmt.avif",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "200005",
+              "title": "儿童黏土动画昼夜阶段信息图",
+              "prompt": "制作一张信息图，解释“{slot name=\"内容\" default=\"一天中的各个阶段\"}”，适合“{slot name=\"受众\" default=\"6岁儿童\"}”。风格为独特的黏土动画，具有夸张的表情、大大的眼睛和迷人的幽默感。哑光黏土纹理、手工制作的道具和温暖实用的布景灯光是其主要特色。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_ujqtcb/afts/img/fxh5QLWkSWoAAAAAgGAAAAgADvN3AQFr/fmt.avif",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "漫画长图",
+          "name": "漫画长图",
+          "prompts": [
+            {
+              "id": "100006",
+              "title": "Gemini3 近期更新",
+              "prompt": "用浮世絵+茶杯头的风格为 “{slot name=\"内容\" default=\"Gemini3 近期更新\"}” 生成信息图，文字用中文",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_ujqtcb/afts/img/jraGQI9HpZIAAAAAgIAAAAgADvN3AQFr/fmt.avif",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "200006",
+              "title": "Nano banan pro 更新",
+              "prompt": "你是一个擅长中文的日本漫画家，有着强烈的个人手绘风格。“{slot name=\"动漫名称\" default=\"鬼灭之刃\"}”的原始草稿手绘图，你是作者之一。请使用你擅长的个人漫画线稿图风格, 调用Nano Banana Pro 将如下内容，基于你的理解，生成你的分格漫画手稿图！不要输出分析内容，直接输出分格漫画图片，图中使用中文表达。**内容**：“{slot name=\"内容\" default=\"Nano Banana Pro更新：核心升级：基于Gemini 3 Pro，强化知识库与推理能力，支持4K超清图像生成及多种比例。文字突破：图像内多国文字渲染精准清晰（海报/标志等）。精准控制：可调光线（昼夜转换）、相机参数，支持同时参考多张图像合成复杂场景。场景应用：专业设计（Logo/产品图）、内容创作（双语菜单/漫画）、照片修复（4K智能修图）。支持多轮迭代优化至满意效果\"}”",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_ujqtcb/afts/img/wXwaToBaG18AAAAAgIAAAAgADvN3AQFr/fmt.avif",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "200019",
+              "title": "手绘水彩风格西安游记",
+              "prompt": "西安3天2晚行程，要求水平构图，手绘水彩风格，包含具体的景点和美食元素。文字用中文",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_ujqtcb/afts/img/hU5ySoRxjVIAAAAAgHAAAAgADvN3AQFr/fmt.webp",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "文章解读",
+          "name": "文章解读",
+          "prompts": [
+            {
+              "id": "200018",
+              "title": "哆啦 A 梦的 AntV infographic 大揭秘",
+              "prompt": "以{slot name=\"漫画主角\" default=\"大雄和哆啦A梦\"}为主人公，用漫画形式讲解，带领读者由浅入深地学习并了解内容。内容：“{slot name=\"内容\" default=\"Antv infographic 结合 AntV 的可视化和 AI 文本信息理解和处理能力，提供一套技术方案可以将文字处理成美观、易懂、可编辑信息图。特性：- 模版丰富：~200 个信息图模版，包含时序、比较类、原因分析、流程、层次等。 - 样式风格：支持多种色板主题，手绘、纹理、深色主题等，且支持 AI 自动配色； - 编辑能力：提供二次编辑能力 - 接入：支持 SDK接入、API接入、开源接入等多种接入方式\"}”",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_ujqtcb/afts/img/R8hYRIH4-bQAAAAAgHAAAAgADvN3AQFr/fmt.avif",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "infographic_chart",
+      "name": "Infographic Chart",
+      "description": "Infographic Chart related prompts",
+      "tags": [
+        {
+          "id": "对比图",
+          "name": "对比图",
+          "prompts": [
+            {
+              "id": "400017",
+              "title": "锂离子电池 vs 固态电解质技术",
+              "prompt": "当前锂离子电池能量密度达300Wh/kg，但面临充电速度慢（30分钟充至80%）和低温性能衰减（-20℃容量下降30%）问题。通过固态电解质技术，可以实现500Wh/kg能量密度，支持10分钟快充和-40℃稳定运行。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_qa8qxu/afts/img/A*UbHbTpoLyqEAAAAAUXAAAAgAemJ7AQ/fmt.avif",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "路线图",
+          "name": "路线图",
+          "prompts": [
+            {
+              "id": "400016",
+              "title": "OpenAI发展历程",
+              "prompt": "OpenAI于2015年12月由萨姆·奥尔特曼、埃隆·马斯克等联合创立，初期定位为非营利组织；2018年马斯克退出后，2019年转型为有限营利实体并获微软10亿美元投资；2022年11月发布ChatGPT，5天用户突破100万；2023年收入达16亿美元，估值超千亿美元；2024年推出视频模型Sora及多模态模型GPT-4o，估值达800亿美元；截至2023年11月员工数770人，福布斯云计算百强位列榜首。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_qa8qxu/afts/img/A*qryBSZk8ktcAAAAARuAAAAgAemJ7AQ/fmt.avif",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "5",
+              "title": "前端组件设计到上线流程",
+              "prompt": "前端组件设计到上线流程",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_qa8qxu/afts/img/A*PaAKS7FvoSUAAAAASrAAAAgAemJ7AQ/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "韦恩图",
+          "name": "韦恩图",
+          "prompts": [
+            {
+              "id": "400012",
+              "title": "产品、运营、市场经理核心能力对比",
+              "prompt": "调研表明，产品经理、运营经理、市场经理，这三个岗位虽然职责不同，但都要求：数据分析能力、项目管理能力、跨部门协作能力。这也是我们人才培养的重点方向。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_qa8qxu/afts/img/A*gxtBTYPiWXgAAAAATWAAAAgAemJ7AQ/fmt.webp",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "趋势图",
+          "name": "趋势图",
+          "prompts": [
+            {
+              "id": "400011",
+              "title": "教师招聘与教学质量提升探索",
+              "prompt": "从教师招聘难到教学质量提升，我们做了以下探索：提高入职待遇、优化培训体系、建立导师制、完善评价机制。通过这些措施，新教师留存率提升了40%，教学质量显著改善。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_qa8qxu/afts/img/A*wzuBTL1pNdIAAAAATXAAAAgAemJ7AQ/fmt.webp",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "漏斗图",
+          "name": "漏斗图",
+          "prompts": [
+            {
+              "id": "400010",
+              "title": "客户转化漏斗分析",
+              "prompt": "从潜在客户到最终购买者，每一个关键步骤，如广告点击、访问网站、填写表单和完成购买，可以直观地了解营销活动的效果，并找出流失环节进行优化。例如，如果发现大量客户在填写表单阶段流失，可以改进表单设计或简化流程，从而提高整体转化率。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_qa8qxu/afts/img/A*ijPqRYvh66oAAAAATIAAAAgAemJ7AQ/fmt.avif",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "列表",
+          "name": "列表",
+          "prompts": [
+            {
+              "id": "400009",
+              "title": "风险等级与频率分析",
+              "prompt": "针对高领高损风险，策略为直接规避；针对低频高损，可以进行风险转移，购买保险产品；针对低损低频的风险一般采用风险接受的方式。最后针对低损高频风险，进行风险控制。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_qa8qxu/afts/img/A*KnMgQ4cvyZMAAAAATaAAAAgAemJ7AQ/fmt.webp",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "象限图",
+          "name": "象限图",
+          "prompts": [
+            {
+              "id": "400008",
+              "title": "风险等级与频率分析",
+              "prompt": "针对高领高损风险，策略为直接规避；针对低频高损，可以进行风险转移，购买保险产品；针对低损低频的风险一般采用风险接受的方式。最后针对低损高频风险，进行风险控制。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_qa8qxu/afts/img/A*BLs7Q6lTjrYAAAAASnAAAAgAemJ7AQ/fmt.webp",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            },
+            {
+              "id": "400007",
+              "title": "风险等级与频率分析",
+              "prompt": "针对高领高损风险，策略为直接规避；针对低频高损，可以进行风险转移，购买保险产品；针对低损低频的风险一般采用风险接受的方式。最后针对低损高频风险，进行风险控制。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_qa8qxu/afts/img/A*5uoKSqfNxLQAAAAAS-AAAAgAemJ7AQ/fmt.webp",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "根因图",
+          "name": "根因图",
+          "prompts": [
+            {
+              "id": "400006",
+              "title": "电商平台购物车弃置率高",
+              "prompt": "电商平台购物车弃置率高达60%，这只是表象。更深层的原因包括：支付环节过于复杂、配送时效预期不准确、价格波动频繁导致观望心理，最底层则是用户信任度不足和竞争平台分流。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_qa8qxu/afts/img/A*HGFQSaKG4HsAAAAASkAAAAgAemJ7AQ/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "折线图",
+          "name": "折线图",
+          "prompts": [
+            {
+              "id": "400005",
+              "title": "绿能科技公司碳减排量",
+              "prompt": "2019-2023年，绿能科技公司的碳减排量持续攀升。2019年处理量120万吨，2020年通过技术创新增至190万吨。2021年新设备投产后达到280万吨，2022年拓展国际市场后跃至420万吨，2023年突破550万吨。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_qa8qxu/afts/img/A*0xhIQpQJEa0AAAAAS6AAAAgAemJ7AQ/fmt.webp",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "流程图",
+          "name": "流程图",
+          "prompts": [
+            {
+              "id": "400002",
+              "title": "微信支付流程",
+              "prompt": "微信支付流程：1.小程序端发起支付请求→2.服务端生成预支付订单→3.调用微信支付统一下单API→4.返回支付参数给小程序→5.小程序调用微信支付→6.微信服务器回调支付结果→7.服务端更新缴费状态",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_qa8qxu/afts/img/A*QMbSSbF_tLQAAAAAXJAAAAgAemJ7AQ/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "楼梯图",
+          "name": "楼梯图",
+          "prompts": [
+            {
+              "id": "3",
+              "title": "阿里巴巴技术人职级与职责",
+              "prompt": "在阿里巴巴，技术人的职级从 P5 到 P10，每一级都对应着不同的职责与能力要求。P5 是初入职场的执行者，主要负责完成具体任务，在指导下学习和成长；P6 是独立贡献者，能够自主解决问题并交付模块级的工作成果；P7 开始承担更复杂的系统设计与项目推进，成为团队中的技术骨干；P8 则需要具备架构能力，主导大型项目的实施，并在领域内形成影响力；P9 是技术专家或管理者，负责跨团队的战略规划与资源整合，推动业务创新；而 P10 作为行业领军人物，不仅要在公司内部引领技术方向，还要在行业内树立标杆，为组织带来深远的技术和商业价值。",
+              "negativePrompt": "",
+              "previewUrl": "https://mdn.alipayobjects.com/huamei_qa8qxu/afts/img/A*BJ7pSb4R72MAAAAAUWAAAAgAemJ7AQ/original",
+              "parameters": {
+                "width": 1024,
+                "height": 1024,
+                "steps": 30,
+                "guidance": 7.5
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
